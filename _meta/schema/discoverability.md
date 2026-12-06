@@ -15,3 +15,5 @@ A999,,example query,example search,2026-12-06,UNKNOWN,,unknown,unknown,example,i
 ```
 
 UTF-8, LF, RFC 4180 CSV quoting. IDs are immutable and unique within the register. Never silently change column order or meaning; update schema, migration note and validator together. Unknown values must not be fabricated.
+
+Batch 03 tooling category: `sandbox-dns-blocked` is recorded in the existing comparison_group field. It represents a sandbox DNS limitation, not a repository failure, an archival gap or a failed trust gate. The 30 historical access observations are unchanged.

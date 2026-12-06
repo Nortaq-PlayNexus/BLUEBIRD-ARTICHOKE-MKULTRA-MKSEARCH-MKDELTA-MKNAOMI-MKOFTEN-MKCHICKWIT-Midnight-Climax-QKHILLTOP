@@ -1,7 +1,8 @@
-"""Batch 02: scan the pinned TodayInCIA metadata checkout, without network or PDFs.
+"""Batch 03 corrected gate: optional existing local metadata checkout only, without network or PDFs.
+Do not clone in the sandbox; use another agent's supplied TSV feed.
 
 Run with Python 3.10+: python tools/scan_todayincia.py PATH_TO_PINNED_CLONE
-Outputs are staged in working/batch02-full for review, never auto-pushed.
+Outputs are staged in working/batch03-full for review, never auto-pushed.
 """
 import argparse
 import csv
@@ -14,7 +15,7 @@ from pathlib import Path
 
 SHA = "eb1ce44031a35d2a640b067abe7784c211903d93"
 REPO = "https://github.com/MuckRock/TodayInCIA"
-GATE = re.compile(r"^[Cc][Ii][Aa]-RDP[0-9]{2}[-A-Za-z]?[0-9]{5}[RAra][0-9]{12}-[0-9]$")
+GATE = re.compile(r"^cia-rdp[0-9]{2}[-a-z]?[0-9]{5}[ra][0-9]{12}-[0-9]$", re.IGNORECASE)
 EXTRACT = re.compile(r"\bCIA-RDP[A-Z0-9-]+[AR]\d{9,}-\d\b", re.I)
 YEAR = re.compile(r"OTD in (\d{4}):", re.I)
 WINDOWS = [
@@ -76,20 +77,20 @@ def main():
         (args.out / "trust_sample.csv").open("w", newline="", encoding="utf-8") as tf,
     ):
         cw, rw, tw = [csv.writer(f, lineterminator="\n") for f in (cf, rf, tf)]
-        cw.writerow(["record_id", "doc_date", "programme_window", "in_window"])
-        rw.writerow(["record_id", "repo_url", "commit_sha", "programme", "confidence"])
-        tw.writerow(["repo_url", "record_id", "source_path", "test_url", "result", "notes"])
+        cw.writerow(["record_id", "record_id_norm", "doc_date", "source_file", "windows[]", "window_count", "provenance", "gate_result", "confidence"])
+        rw.writerow(["record_id", "record_id_norm", "repo_url", "commit_sha", "programme_claimed", "confidence"])
+        tw.writerow(["repo_url", "record_id", "source_path", "test_url", "result", "notes", "record_id_norm"])
         for key in sorted(records):
             rec = records[key]
             rid, p = rec["id"], rec["path"]
-            a = bool(GATE.fullmatch(rid))
+            a = bool(GATE.fullmatch(key))
             b, c = p in tree, tree.get(p) == "blob"
             result = "fail-format" if not a else "fail-path" if not (b and c) else "pass"
             counts[result] += 1
             normalized += bool(GATE.fullmatch(rid.upper()))
             flag = lambda x: "pass" if x else "fail"
             tw.writerow([REPO, rid, p, REPO + "/tree/" + SHA, result,
-                         f"batch02-full;A={flag(a)};B={flag(b)};C={flag(c)}"])
+                         f"batch03-gate;A={flag(a)};B={flag(b)};C={flag(c)}", key])
             if len(rec["dates"]) != 1:
                 ambiguous += 1
                 continue
@@ -100,11 +101,14 @@ def main():
             matched = [slug for slug, lo, hi in WINDOWS if lo <= y <= hi]
             distinct_in_windows += bool(matched)
             for slug in matched:
-                cw.writerow([rid, d, slug, "Y"])
-                candidate_count += 1
                 window_counts[slug] += 1
+            if matched:
+                joined = ";".join(matched)
+                cw.writerow([rid, key, d, p, joined, len(matched),
+                             "muckrock-local", result, "unverified"])
+                candidate_count += 1
                 if result == "pass":
-                    rw.writerow([rid, REPO, SHA, slug, "unverified"])
+                    rw.writerow([rid, key, REPO, SHA, joined, "unverified"])
                     promoted += 1
     summary = {
         "scope": "full pinned CSV tree", "pinned_commit": SHA,
@@ -119,7 +123,8 @@ def main():
         "literal_gate": {k: counts[k] for k in ("pass", "fail-format", "fail-path")},
         "case_normalized_diagnostic": normalized, "passing_candidate_rows": promoted,
         "date_basis": "OTD year + filename month/day; source metadata, unverified",
-        "candidate_rule": "overlapping date windows are not programme evidence",
+        "candidate_rule": "one row per normalized ID; overlapping date windows are not programme evidence",
+        "window_assignments": sum(window_counts.values()),
         "output_sizes": {p.name: p.stat().st_size for p in args.out.glob("*.csv")},
     }
     (args.out / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
