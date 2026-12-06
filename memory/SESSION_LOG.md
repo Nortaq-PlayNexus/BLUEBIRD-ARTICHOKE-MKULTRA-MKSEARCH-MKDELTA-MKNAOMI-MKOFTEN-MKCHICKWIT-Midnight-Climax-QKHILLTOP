@@ -33,3 +33,7 @@ Use dated entries with base commit, scope, actual changes, evidence acquisitions
 - Base 26f5652a1c809a81a8648469498bad7bec6d62d9. Confirmed official GovInfo package CHRG-95shrg96408O and hearing date; corrected second hearing to September 1977 via library bibliographic records and CIA v. Sims citation. No second GovInfo package identified.
 - Added S12–S15, L012–L014, A008–A011; closed L011 as retired method, not disproved record. Updated fetchlog and memory. Source catalogue verification recorded separately from full-document verification.
 - No downloads or hashes: local curl DNS resolution failed and mediated PDF retrieval inaccessible. No documents/claims/relationships rows created. Next task: acquire original bytes via a network-capable environment.
+
+## 2026-12-06 | CIA-only GitHub discovery batch 1
+
+- Base 28f4e37654b93f600e7a767c43c61f1430aaccd4. 10 candidates screened; bounded tree and metadata-file inspection, not a full corpus enumeration. No PDF/image bytes downloaded. 15 candidate IDs; 0 NAIDs. Trust checks: all unresolved (tool inaccessible or homepage redirect); no definitive dead links. GitHub repository metadata, IDs and trust paths recorded separately from original-document manifest. Scope remains the ten CIA programmes only. Existing registers appended in place where compatible; no originals or findings promoted.

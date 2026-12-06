@@ -23,3 +23,7 @@ Official advanced-search URL redirected, legacy search inaccessible, and the onl
 ## Latest checkpoint: citation-led pivot (supersedes older queue)
 
 L011 closed as an abandoned search method; candidate relevance unverified. Acquire S12 and S13/S14/S15, hash and review before any manifest entries. Then extract cited IDs, search current CIA routes and verify NARA coordinates under L014. User supplied search paths: https://catalog.archives.gov/search?q=OPCHRON&recordGroupNumber=263 and https://catalog.archives.gov/search?q=%22Executive%20Registry%22&recordGroupNumber=263. No NAID yet verified. Do not label tooling limitations as suppression. No ARTICHOKE transition. No evidence bytes obtained.
+
+## CIA-only GitHub discovery checkpoint
+
+10 candidate repositories screened (8 metadata trees; 1 fork skipped; 1 empty skipped). No originals downloaded. 15 target-associated candidate IDs copied verbatim; zero NAIDs. All tested landing pages inaccessible or redirected; trust inconclusive, IDs only. Four discovery registers added; existing source, lead and discoverability registers appended in place; document, claim, relationship registers and manifests untouched. No programme transition. Continue with network-capable landing-page verification; do not treat web tool failures as dead links.
