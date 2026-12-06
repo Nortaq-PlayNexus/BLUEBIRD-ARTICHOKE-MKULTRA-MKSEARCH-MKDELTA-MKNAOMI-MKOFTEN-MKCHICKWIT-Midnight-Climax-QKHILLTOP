@@ -6,22 +6,22 @@ I've dedicated time to tracking down, gathering and organising declassified gove
 
 Publicly available does not necessarily mean publicly discoverable. This project is intended to support historical accountability, transparency and evidence preservation.
 
-> **Archive status:** Initial structure and source leads. Original PDFs have not yet been deposited or individually authenticated. Empty evidence folders do not imply records exist.
+> **Archive status:** Initial structure and source leads. Original PDFs have not yet been deposited or individually authenticated. Categories are instantiated only when actual material exists. See the controlled vocabulary.
 
 ## Programme directory
 
 | Programme | Research scope |
 | --- | --- |
-| [BLUEBIRD](programmes/BLUEBIRD/README.md) | Early CIA research into interrogation, drugs and hypnosis. |
-| [ARTICHOKE](programmes/ARTICHOKE/README.md) | CIA interrogation and behavioural-control research; successor name to BLUEBIRD. |
-| [MKULTRA](programmes/MKULTRA/README.md) | CIA behavioural research including experiments without informed consent. |
-| [MKSEARCH](programmes/MKSEARCH/README.md) | Follow-on research associated with MKULTRA. |
-| [MKDELTA](programmes/MKDELTA/README.md) | Operational application of materials associated with MKULTRA; historical oversight research. |
-| [MKNAOMI](programmes/MKNAOMI/README.md) | CIA chemical and biological capabilities; historical accountability and oversight. |
-| [MKOFTEN](programmes/MKOFTEN/README.md) | Drug effects and toxicology research; investigate programme boundaries in original records. |
-| [MKCHICKWIT](programmes/MKCHICKWIT/README.md) | Research concerning information about foreign-developed drugs. |
-| [Operation Midnight Climax](programmes/Operation-Midnight-Climax/README.md) | Covert drug experimentation involving unsuspecting people; research survivor testimony and oversight. |
-| [QKHILLTOP](programmes/QKHILLTOP/README.md) | Research lead associated with interrogation and alleged foreign brainwashing methods. |
+| [BLUEBIRD](programmes/01-bluebird/README.md) | Early CIA research into interrogation, drugs and hypnosis. |
+| [ARTICHOKE](programmes/02-artichoke/README.md) | CIA interrogation and behavioural-control research; successor name to BLUEBIRD. |
+| [MKULTRA](programmes/03-mkultra/README.md) | CIA behavioural research including experiments without informed consent. |
+| [MKSEARCH](programmes/04-mksearch/README.md) | Follow-on research associated with MKULTRA. |
+| [MKDELTA](programmes/05-mkdelta/README.md) | Operational application of materials associated with MKULTRA; historical oversight research. |
+| [MKNAOMI](programmes/06-mknaomi/README.md) | CIA chemical and biological capabilities; historical accountability and oversight. |
+| [MKOFTEN](programmes/07-mkoften/README.md) | Drug effects and toxicology research; investigate programme boundaries in original records. |
+| [MKCHICKWIT](programmes/08-mkchickwit/README.md) | Research concerning information about foreign-developed drugs. |
+| [Operation Midnight Climax](programmes/09-midnight-climax/README.md) | Covert drug experimentation involving unsuspecting people; research survivor testimony and oversight. |
+| [QKHILLTOP](programmes/10-qkhilltop/README.md) | Research lead associated with interrogation and alleged foreign brainwashing methods. |
 
 ## Central research registers
 
@@ -39,3 +39,7 @@ See [methodology](methodology/README.md), [source intake](methodology/intake.md)
 ## Project continuity
 
 For future research sessions and AI contributors, start with [AGENTS.md](AGENTS.md) and [project memory](PROJECT_MEMORY.md). The [handover](memory/HANDOVER.md), [session log](memory/SESSION_LOG.md) and [baseline inventory](memory/BASELINE_INVENTORY.tsv) preserve the archive's progress, structure and outstanding work. The live Git tree and central registers remain authoritative.
+
+## Archive contract
+
+[Register schemas](_meta/schema), [controlled vocabulary](_meta/vocab.csv), [provenance](_meta/provenance.md), [licence](LICENSE), and [disclaimer](DISCLAIMER.md). Programme manifests are filtered views of the central document register. Run `python tools/validate_archive.py` in a checkout before evidence commits. The archive is already published; do not rerun an initialisation/publish script.

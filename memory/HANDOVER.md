@@ -1,32 +1,17 @@
 # Current handover
 
 Date: 2026-12-06
-Last inspected pre-memory HEAD: `a867b28b290e2c1661393b562280b9107823a71c`
+Inspected base HEAD: 377fcbaae08cec39a9dc96f0dc0d0b180064c37d
 
 ## Completed
+- Audit: confirmed all ten programmes already separate and every category tracked via README, not empty Git directories.
+- Normalised ten programme folders to numbered lowercase paths. Removed placeholder-only old folders; preserved history and original memory baseline. Added schemas, vocabulary, provenance, rights/disclaimer, manifests and checkout validator.
+- S06 indexed page 2 text describes the CIA director's report of 14 BLUEBIRD/ARTICHOKE boxes and hundreds of MKSEARCH records. Original bytes and screenshot unavailable: no document, claim or relationship row created. Direct open redirected; external exact ID search succeeded. Logged both observations.
+- Tested the proposed CIA-RDP80-01794 search; no confirmed relevant results in returned output. Logged bounded negative result and L011. Prefix relevance remains unverified.
 
-- Public repository created by owner; initial README and full archive skeleton published to main.
-- Verified ten programme folders, 160 evidence categories and 181 pre-memory files via non-truncated recursive Git tree.
-- Eleven seed source leads and ten open investigation leads registered.
-- Project memory initialised in this change.
-
-## Not yet completed
-
-- No original evidence PDFs acquired or uploaded; document register has header only.
-- Seed URLs and their document contents require verification.
-- No evidence-backed claims, relationship rows or discoverability audits completed.
-- No autonomous monitoring or scheduled task configured.
-
-## Next research queue
-
-1. Verify S06, CIA director newsletter of 12 September 1977, especially reported rediscovery of BLUEBIRD/ARTICHOKE and MKSEARCH records; capture page references and exact archival identifier.
-2. Verify S01–S02 and the relevant CIA collection listings. Locate associated historical finding aids and document identifiers.
-3. Verify S04, the 1977 Senate hearing, then S03, S05, S07 and S08. Separate primary documents from editorial summaries.
-4. Resolve S11 before treating it as a factual release lead. Search official oversight sources if its URL fails.
-5. Acquire lawfully redistributable original records; register SHA-256, origin, date, rights, pages and storage path. If binary upload is unavailable, record this as a blocker rather than a completed acquisition.
-6. Investigate related archival series, missing attachments and funding/oversight records for all ten programmes; document search coverage and negative results with limitations.
-7. Update registers, memory and log after each session; verify committed results.
-
-## Resume checklist
-
-Read AGENTS.md and PROJECT_MEMORY.md; compare current HEAD and tree with this checkpoint; inspect the latest registers and log; choose the next unresolved task allowed by the user. Do not redo verified acquisitions.
+## Next action: acquire evidence, not more scaffolding
+1. Obtain S06 via lawful public download or alternate authenticated archival copy, check source identity/rights and hash original bytes. Verify page 2 visually.
+2. Confirm the proposed prefix through an official finding aid before following sibling records. Verify S01/S02 and use documented cross-references. Do not guess that numerical siblings share a subject.
+3. Commit original bytes to numbered programme/raw, update central document register and manifest, then add supported page-cited claims and relationships. Follow _meta/provenance.md.
+4. Verify S04, S03, S05, S07, S08 and S11 as previously queued. Continue controlled discoverability comparisons (topic, title, exact ID, comparator records).
+5. No local gh authentication or PDF rehash verified. The live repo is public; no publishing script required. Validator has been added but not run on a local checkout by this session. No background task configured.

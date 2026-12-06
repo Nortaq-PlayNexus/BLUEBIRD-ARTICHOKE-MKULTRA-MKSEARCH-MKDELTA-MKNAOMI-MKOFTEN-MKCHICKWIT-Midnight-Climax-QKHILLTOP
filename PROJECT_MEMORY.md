@@ -1,6 +1,6 @@
 # Project memory | CIA historical programme archive
 
-Last updated: 2026-12-06 (memory initialisation).
+Last updated: 2026-12-06 (structure audit).
 
 ## Identity and purpose
 
@@ -12,25 +12,19 @@ This independent project brings together fragmented, obscure and difficult-to-lo
 
 ## Stable structure
 
-All ten programme folders are under `programmes/`: BLUEBIRD, ARTICHOKE, MKULTRA, MKSEARCH, MKDELTA, MKNAOMI, MKOFTEN, MKCHICKWIT, Operation-Midnight-Climax and QKHILLTOP.
+Ten numbered lowercase programme directories under `programmes/`:
+- `01-bluebird`
+- `02-artichoke`
+- `03-mkultra`
+- `04-mksearch`
+- `05-mkdelta`
+- `06-mknaomi`
+- `07-mkoften`
+- `08-mkchickwit`
+- `09-midnight-climax`
+- `10-qkhilltop`
 
-Each contains a programme README and the same sixteen evidence categories:
-- 01-government-agencies
-- 02-congressional-oversight
-- 03-courts-and-litigation
-- 04-police-and-law-enforcement
-- 05-military-and-intelligence
-- 06-foia-and-declassification
-- 07-universities-and-research
-- 08-medical-and-ethics
-- 09-contractors-and-finance
-- 10-witnesses-and-survivors
-- 11-media-and-scholarship
-- 12-original-records
-- 13-transcripts-and-ocr
-- 14-analysis-and-timelines
-- 15-cross-references
-- 16-missing-records-and-leads
+The sixteen original evidence categories now live in `_meta/vocab.csv`; create evidence folders only for actual material. Originals go in `raw/`, with `manifest.csv` mirroring the programme's central document rows. Standard GitHub entry-point filenames remain uppercase by convention. Schema contracts: `_meta/schema/`; intake policy: `_meta/provenance.md`; validator: `tools/validate_archive.py`.
 
 Central registers:
 - `registers/sources.csv`: source leads, not necessarily acquired records.
@@ -56,3 +50,7 @@ At inspected commit `a867b28b290e2c1661393b562280b9107823a71c`: 181 tracked file
 ## Limitations
 
 This file provides durable repository-based context, not guaranteed permanent ChatGPT recall. A future assistant needs access to this repository and must read it. It does not run research or update itself automatically. No private user details or secrets belong in this public memory.
+
+## Structure audit checkpoint
+
+At base 377fcbaae08cec39a9dc96f0dc0d0b180064c37d, 187 tracked files and 160 category README placeholders existed; no evidence bytes were present. Owner-directed normalisation removed 170 old programme README paths and replaced them with ten numbered programme READMEs and ten manifest headers. Old paths remain in Git history and the original baseline inventory. No evidence removed. S06 indexed text found but PDF bytes/page screenshot unavailable; prefix CIA-RDP80-01794 relevance unverified. Three discoverability observations added, 11 source leads retained, one new research lead added, zero authenticated original deposits. See latest handover.

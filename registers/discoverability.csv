@@ -1,1 +1,4 @@
-audit_id,document_id,query,search_provider,tested_at,found,rank,ocr_status,index_directive,comparison_group,notes
+audit_id,document_id,query,search_provider,tested_at,found,rank,ocr_status,index_directive,comparison_group,notes,source_id,lead_id
+"A001","","site:cia.gov/readingroom ""CIA-RDP05S00620R000601400050-6""","external web search","2026-12-06","Y","","available","unknown","s06-access","Indexed PDF page text returned, including page 2; rank not recorded.","S06",""
+"A002","","https://www.cia.gov/readingroom/docs/CIA-RDP05S00620R000601400050-6.pdf","direct URL retrieval","2026-12-06","N","","unknown","unknown","s06-access","Direct open returned Reading Room HTML; page image request also redirected. Fragment URL returned indexed text. Does not establish intentional suppression.","S06",""
+"A003","","site:cia.gov/readingroom ""CIA-RDP80-01794"" BLUEBIRD ARTICHOKE","external web search","2026-12-06","N","","unknown","unknown","prefix-pilot","No confirmed relevant results in returned output; no enumeration of siblings; prefix relevance unverified.","","L011"

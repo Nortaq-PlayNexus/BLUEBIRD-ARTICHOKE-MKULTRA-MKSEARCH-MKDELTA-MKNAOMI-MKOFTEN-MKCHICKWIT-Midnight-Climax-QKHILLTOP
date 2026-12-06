@@ -15,3 +15,10 @@ Use dated entries with base commit, scope, actual changes, evidence acquisitions
 - Added AGENTS.md, PROJECT_MEMORY.md, memory/HANDOVER.md, memory/SESSION_LOG.md, memory/BASELINE_INVENTORY.tsv and memory/README.md; linked memory from root README.
 - No research evidence added in this change. Next action: verify S06 and S01–S02.
 - Base commit: `a867b28b290e2c1661393b562280b9107823a71c`. The commit containing this entry is discoverable through Git history; no self-referential commit hash is required.
+
+## 2026-12-06 | ZERODAY structure audit
+
+- Base: 377fcbaae08cec39a9dc96f0dc0d0b180064c37d. Verified 187 tracked files and 160 tracked category READMEs; no evidence originals.
+- Replaced placeholder programme paths with numbered lowercase folders; manifests and controlled vocabulary now define the structure. Added six schemas, chain-of-custody contract, licence, disclaimer, attributes and checkout validator. Root memory and navigation updated.
+- All 11 source leads retained; S06 indexed page text accessible but PDF bytes and page image not acquired. Added three bounded discoverability observations and L011 for unverified prefix relevance. Zero authenticated documents; no claim or relationship rows promoted.
+- Old placeholder paths preserved in Git history; no evidence bytes removed. Local download failed at DNS resolution; direct web PDF redirected. No local CLI auth or validator execution claimed. Next task: obtain original S06 and verify page 2.

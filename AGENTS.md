@@ -11,7 +11,7 @@ This is the persistent entry point for every new work session. Read [PROJECT_MEM
 
 ## Working rules
 
-- Preserve the ten programme folders and their sixteen evidence categories; no wholesale restructuring without owner approval.
+- Preserve the ten numbered lowercase programme folders and the sixteen-category vocabulary in _meta/vocab.csv. Instantiate categories only when real material exists; store originals in raw/ and use manifest.csv as a filtered view. Read _meta/schema and _meta/provenance.md; require SHA-256 and committed bytes for every document row. Run tools/validate_archive.py in a suitable checkout.
 - Historical public-record research only. Prioritise official releases, original documents, archival finding aids and oversight records; distinguish hypotheses, allegations and verified findings.
 - Record source URLs, identifiers, dates, page references, SHA-256 hashes of original bytes, redistribution rights and verification status. Never treat a source URL or placeholder as a downloaded document.
 - Check archive identifiers, hashes and existing paths before uploading. Keep one canonical copy and cross-reference other programmes. Preserve previous records and corrections.

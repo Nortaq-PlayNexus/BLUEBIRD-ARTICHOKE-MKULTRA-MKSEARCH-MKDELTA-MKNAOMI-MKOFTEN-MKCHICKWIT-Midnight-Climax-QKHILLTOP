@@ -1,0 +1,9 @@
+# Chain of custody and evidence intake
+
+1. Discover a lawful public source; retain URL, original archival ID, observed retrieval date, publisher, access route and rights assessment. Source leads belong in sources.csv, not documents.csv.
+2. Retrieve the original bytes without bypassing access controls; verify file signature and content type. Reject HTML error pages masquerading as PDFs. Preserve source bytes and redactions. Assess redistribution rights and privacy before publication.
+3. Calculate SHA-256 locally (PowerShell: Get-FileHash -Algorithm SHA256; Linux: sha256sum). Compare with any publisher hash if available. Record the result; SHA-256 proves byte identity, not the truth of the record.
+4. Deduplicate by SHA-256 and archive ID. Keep one canonical copy; add source references and cross-programme links rather than copying bytes. Save originals in programmes/NN-slug/raw/ only when deposited; category folders from vocab.csv are created only for real material. Raw is the physical originals layer; category is the semantic classification.
+5. Register original in registers/documents.csv only when bytes are committed and SHA-256 is present. Use per-programme manifest.csv as an exact filtered projection of that register, not a second independent ID allocator. Store OCR/analysis separately. Page verification requires visual review.
+6. Search audits may reference source or lead IDs before an original is obtained. Log exact query/provider/date, observed result, rank only when known, redirect or error, and comparison group. UNKNOWN is not a failed search. Do not infer intentional concealment from a result or redirect alone.
+7. Preserve history; update programme counts, memory and session log in the evidence commit. Run python tools/validate_archive.py in a hydrated checkout before pushing; a metadata-only check is not a byte rehash.
