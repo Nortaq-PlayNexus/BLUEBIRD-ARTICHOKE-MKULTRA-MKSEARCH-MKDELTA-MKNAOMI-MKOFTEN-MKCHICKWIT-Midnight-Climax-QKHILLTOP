@@ -1,0 +1,54 @@
+{
+  "scope": "partial",
+  "source": "MuckRock/TodayInCIA",
+  "pinned_commit": "eb1ce44031a35d2a640b067abe7784c211903d93",
+  "tree_csvs": 366,
+  "inspected_csvs": [
+    "csv/04-19.csv",
+    "csv/05-12.csv",
+    "csv/01-03.csv",
+    "csv/07-26.csv",
+    "csv/03-09.csv",
+    "csv/01-02.csv",
+    "csv/01-04.csv",
+    "csv/01-05.csv",
+    "csv/01-06.csv",
+    "csv/01-07.csv"
+  ],
+  "distinct_ids": 18361,
+  "source_date_min": "1900-01-03",
+  "source_date_max": "1999-04-19",
+  "unknown_or_conflicting_dates": 0,
+  "ids_by_decade": {
+    "1900": 17,
+    "1940": 1026,
+    "1950": 6384,
+    "1960": 4467,
+    "1970": 2749,
+    "1980": 3558,
+    "1990": 160
+  },
+  "distinct_ids_in_windows": 11944,
+  "candidate_rows": 39216,
+  "window_counts": {
+    "01-bluebird": 1360,
+    "02-artichoke": 1384,
+    "03-mkultra": 6599,
+    "04-mksearch": 3701,
+    "05-mkdelta": 4467,
+    "06-mknaomi": 4467,
+    "07-mkoften": 4467,
+    "08-mkchickwit": 4467,
+    "09-midnight-climax": 5642,
+    "10-qkhilltop": 2662
+  },
+  "literal_gate": {
+    "pass": 0,
+    "fail_format": 18361,
+    "fail_path": 0
+  },
+  "case_normalized_diagnostic": 18361,
+  "new_passing_candidate_rows": 0,
+  "date_basis": "OTD year plus filename month/day; source-reported, not independently verified",
+  "candidate_rule": "one row per matching window; overlaps intentional; no programme association established"
+}

@@ -31,3 +31,7 @@ L011 closed as an abandoned search method; candidate relevance unverified. Acqui
 ## Batch 02 offline gate
 
 Historic checks completed: 12 pass, 18 fail-format, no path failures. CIACR filename coordinate retained unassigned. Parent retry 404 logged as L016. Continue TodayInCIA metadata-only scan at pinned SHA; 366 CSVs in 369-file tree. Local clone blocked by DNS and gh unavailable. Literal regex excludes lower-case rdp; normalized diagnostics do not count as passes. No CIA website retrieval, no evidence bytes.
+
+## Batch 02 bounded TodayInCIA scan
+
+10/366 daily CSVs read from the pinned commit (18361 distinct identifiers; 11944 in at least one requested date window; 39216 candidate-window rows). All 18361 fail the literal case-sensitive RDP format test, although all match after uppercasing; this is a diagnostic, not permission to alter source spelling. All selected source paths exist as committed blobs. Candidate rows and all 18361 gate results are recorded. No new MuckRock IDs promoted into record_ids.csv. Source OTD dates are metadata, not independently confirmed document dates or evidence of programme relevance. Full corpus scan incomplete: local DNS blocked, gh unavailable, larger mediated batch timed out. No document bytes acquired. See _meta/batch02_muckrock_scan.json. Continue with full local metadata runner when a pinned clone is available; preserve earlier history.
