@@ -1,0 +1,116 @@
+{
+  "pin": "eb1ce44031a35d2a640b067abe7784c211903d93",
+  "files": [
+    {
+      "p": "01-31",
+      "sha": "604b6ca407d27344f38ca609c13e661e3a4fcd61",
+      "rows": 2228,
+      "hits": 2218,
+      "missing": 0
+    },
+    {
+      "p": "02-01",
+      "sha": "49f14cf8fb4c2b00e8919ec9c9bd461d1046b0ad",
+      "rows": 4677,
+      "hits": 4650,
+      "missing": 0
+    },
+    {
+      "p": "02-02",
+      "sha": "5a850a7cb1fcb8204af1b43c24bce37e1125013c",
+      "rows": 2298,
+      "hits": 2293,
+      "missing": 0
+    },
+    {
+      "p": "02-03",
+      "sha": "2a2e57e6ebda850eb36e175a490e4b4fbf747565",
+      "rows": 2201,
+      "hits": 2192,
+      "missing": 0
+    },
+    {
+      "p": "02-04",
+      "sha": "58cb52338a563899d056b572e38afd380f5e0e2a",
+      "rows": 2157,
+      "hits": 2152,
+      "missing": 0
+    },
+    {
+      "p": "02-05",
+      "sha": "347b0a4101e371ec13707c98e5730d2e7385d38e",
+      "rows": 1939,
+      "hits": 1927,
+      "missing": 0
+    },
+    {
+      "p": "02-06",
+      "sha": "9b10255aa4dc3d86ead0e9f8527f65073cc092f9",
+      "rows": 2130,
+      "hits": 2111,
+      "missing": 0
+    },
+    {
+      "p": "02-07",
+      "sha": "1e88535d2094a06c51ba2a3976127aea67b3fedd",
+      "rows": 1932,
+      "hits": 1917,
+      "missing": 0
+    },
+    {
+      "p": "02-08",
+      "sha": "8f554fc596d1795311dbbfe57ca36a2e398f77e2",
+      "rows": 2080,
+      "hits": 2070,
+      "missing": 0
+    },
+    {
+      "p": "02-09",
+      "sha": "cd4cb3d1228426f60e8941f7091235cefc884632",
+      "rows": 1981,
+      "hits": 1962,
+      "missing": 0
+    },
+    {
+      "p": "02-10",
+      "sha": "1125bbf2a844602949f6b7adb72749068f95548e",
+      "rows": 2031,
+      "hits": 2025,
+      "missing": 0
+    },
+    {
+      "p": "02-11",
+      "sha": "01904cb281d59fbf650a2f4242dba30801e2ce96",
+      "rows": 2024,
+      "hits": 2004,
+      "missing": 0
+    },
+    {
+      "p": "02-12",
+      "sha": "72d6b1b5fead74a1f3178c15c72d3c730538b184",
+      "rows": 1969,
+      "hits": 1954,
+      "missing": 0
+    },
+    {
+      "p": "02-13",
+      "sha": "72f5344ca29f5e338a2e0a98a8b68b8bda28b41e",
+      "rows": 2043,
+      "hits": 2033,
+      "missing": 0
+    },
+    {
+      "p": "02-14",
+      "sha": "568485488c52e15adb3341707f855ec510fae9e2",
+      "rows": 2012,
+      "hits": 1991,
+      "missing": 0
+    }
+  ],
+  "rows_read": 33702,
+  "id_occurrences": 33499,
+  "distinct": 33499,
+  "numeric_rows": 3,
+  "rate": 0.9939766185983028,
+  "anomalies": []
+}
