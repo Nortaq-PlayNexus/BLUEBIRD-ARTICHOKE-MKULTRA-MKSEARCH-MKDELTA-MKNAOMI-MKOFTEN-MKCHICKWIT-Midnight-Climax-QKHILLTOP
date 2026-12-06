@@ -9,4 +9,7 @@
 "L008","08-mkchickwit","Locate and verify original records and related archival references.","S04 S07","open"
 "L009","09-midnight-climax","Locate and verify original records and related archival references.","S03 S04","open"
 "L010","10-qkhilltop","Locate and verify original records and related archival references.","S08","open"
-"L011","01-bluebird","Verify relevance of CIA-RDP80-01794 prefix using public finding aids; initial external searches returned no confirmed relevant siblings.","S09","open"
+"L011","01-bluebird","Retired blind-prefix investigation; CIA-RDP80-01794R000100230024-0 relevance unverified. Do not revisit without corroborating citation.","S09","closed"
+"L012","01-bluebird","Acquire GovInfo CHRG-95shrg96408O original bytes and verify cover and rights; extract cited archival identifiers after review.","S04 S12","blocked"
+"L013","01-bluebird","Locate official package or complete library scan of 20–21 September 1977 hearing; verify bytes and catalogue metadata.","S13 S14 S15","open"
+"L014","01-bluebird","Investigate user-supplied NARA RG 263 Executive Registry / OPCHRON finding aid; capture verified NAIDs and access restrictions.","S10","open"

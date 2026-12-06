@@ -19,3 +19,7 @@ Inspected base HEAD: 377fcbaae08cec39a9dc96f0dc0d0b180064c37d
 ## Latest Step 1 checkpoint
 
 Official advanced-search URL redirected, legacy search inaccessible, and the only candidate full ID from external search was in an unrelated database-technology discussion. No verified prefix coordinate or official hit count; no sibling walk. Await the offered OPCHRON entry-level finding aid or a verified anchor-derived prefix. Keep BLUEBIRD OPEN. Fetchlog date-only entries record mediated observations, not raw HTTP telemetry. No direct rate-controlled acquisition run performed.
+
+## Latest checkpoint: citation-led pivot (supersedes older queue)
+
+L011 closed as an abandoned search method; candidate relevance unverified. Acquire S12 and S13/S14/S15, hash and review before any manifest entries. Then extract cited IDs, search current CIA routes and verify NARA coordinates under L014. User supplied search paths: https://catalog.archives.gov/search?q=OPCHRON&recordGroupNumber=263 and https://catalog.archives.gov/search?q=%22Executive%20Registry%22&recordGroupNumber=263. No NAID yet verified. Do not label tooling limitations as suppression. No ARTICHOKE transition. No evidence bytes obtained.

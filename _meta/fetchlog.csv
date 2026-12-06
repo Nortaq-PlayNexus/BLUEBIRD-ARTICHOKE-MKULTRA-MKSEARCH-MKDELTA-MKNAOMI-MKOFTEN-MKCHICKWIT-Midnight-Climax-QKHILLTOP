@@ -2,3 +2,5 @@
 "2026-12-06","https://www.cia.gov/readingroom/advanced-search","redirect-observed; HTTP code unknown","",""
 "2026-12-06","https://www.cia.gov/readingroom/search/site/CIA-RDP80-01794","tool-inaccessible; HTTP code unknown","",""
 "2026-12-06","https://www.cia.gov/library/readingroom/docs/CIA-RDP80-01794R000100230024-0.pdf","tool-inaccessible; HTTP code unknown","","CIA-RDP80-01794R000100230024-0"
+"2026-12-06","https://www.govinfo.gov/app/details/CHRG-95shrg96408O","catalogue retrieved via mediated search; HTTP code unknown","","CHRG-95shrg96408O"
+"2026-12-06","https://www.govinfo.gov/content/pkg/CHRG-95shrg96408O/pdf/CHRG-95shrg96408O.pdf","web inaccessible; local curl exit 6 DNS failure; no HTTP response","","CHRG-95shrg96408O"

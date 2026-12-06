@@ -27,3 +27,9 @@ Use dated entries with base commit, scope, actual changes, evidence acquisitions
 
 - Base 8d7e46459a20e42608643d8422f2e398267f0c3c. Official advanced-search redirected; legacy query inaccessible. Exact prefix external searches produced zero confirmed relevant hits; one unverified full ID CIA-RDP80-01794R000100230024-0 from a 2019 discussion, linked PDF inaccessible. No official hit count, no confirmed 404, no original bytes.
 - Added date-precision fetchlog and A004–A007; updated BLUEBIRD README, memory and handover. Added retrieved_by handle column to empty document register and all ten empty manifests, schema v2 and validator. No evidence acquired; validator not executed. Next: OPCHRON finding aid or verified anchors, no sibling walk or ARTICHOKE transition yet.
+
+## 2026-12-06 | Citation-led pivot / Step 1
+
+- Base 26f5652a1c809a81a8648469498bad7bec6d62d9. Confirmed official GovInfo package CHRG-95shrg96408O and hearing date; corrected second hearing to September 1977 via library bibliographic records and CIA v. Sims citation. No second GovInfo package identified.
+- Added S12–S15, L012–L014, A008–A011; closed L011 as retired method, not disproved record. Updated fetchlog and memory. Source catalogue verification recorded separately from full-document verification.
+- No downloads or hashes: local curl DNS resolution failed and mediated PDF retrieval inaccessible. No documents/claims/relationships rows created. Next task: acquire original bytes via a network-capable environment.
