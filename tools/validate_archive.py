@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-HEADERS = {"sources":"source_id,publisher,title,url,source_type,programme_scope,status,verified","documents":"document_id,programme,title,agency,original_date,release_date,archive_id,source_url,local_path,sha256,page_count,rights,verification_status,source_id,category,redaction_state,retrieved_at","claims":"claim_id,programme,claim,document_id,page,evidence_type,confidence,review_status","relationships":"relationship_id,entity_a,entity_b,relationship,date,document_id,page,verification_status","leads":"lead_id,programme,question,source_ids,status","discoverability":"audit_id,document_id,query,search_provider,tested_at,found,rank,ocr_status,index_directive,comparison_group,notes,source_id,lead_id"}
+HEADERS = {"sources":"source_id,publisher,title,url,source_type,programme_scope,status,verified","documents":"document_id,programme,title,agency,original_date,release_date,archive_id,source_url,local_path,sha256,page_count,rights,verification_status,source_id,category,redaction_state,retrieved_at,retrieved_by","claims":"claim_id,programme,claim,document_id,page,evidence_type,confidence,review_status","relationships":"relationship_id,entity_a,entity_b,relationship,date,document_id,page,verification_status","leads":"lead_id,programme,question,source_ids,status","discoverability":"audit_id,document_id,query,search_provider,tested_at,found,rank,ocr_status,index_directive,comparison_group,notes,source_id,lead_id"}
 def read(path, header):
     with path.open(encoding="utf-8", newline="") as f:
         reader = csv.DictReader(f)
@@ -30,6 +30,7 @@ for row in vocab:
     allowed.setdefault(row["dimension"], set()).add(row["value"])
 seen = set()
 for row in registers["documents"]:
+    assert re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,63}", row["retrieved_by"]), "Use a public handle only"
     digest = row["sha256"]
     assert re.fullmatch(r"[0-9a-f]{64}", digest), row["document_id"]
     assert digest not in seen, f"Duplicate original: {digest}"

@@ -25,3 +25,7 @@ This is the persistent entry point for every new work session. Read [PROJECT_MEM
 Update [PROJECT_MEMORY.md](PROJECT_MEMORY.md) if durable scope or decisions changed, [HANDOVER.md](memory/HANDOVER.md) for current status and next steps, and append an entry to [SESSION_LOG.md](memory/SESSION_LOG.md). Update the affected registers in the same commit as evidence additions where possible. Record files actually added, changed or removed, outstanding failures, and the inspected base commit. Check the resulting remote HEAD and tree. Avoid force-pushes or destructive changes. Never claim background work or automatic persistence without an enabled mechanism.
 
 Git history is the authoritative change record. The baseline inventory is a historical snapshot, not a live manifest.
+
+## Public acquisition rules
+
+Hash original bytes and verify rights/privacy before push; no unverified generated prose in raw/ or documents.csv. Use a public handle only in retrieved_by. For direct acquisition requests, use a maximum of one request per two seconds, respect rate limits and stop/back off on errors. Record actual HTTP status and bytes in _meta/fetchlog.csv; if only a mediated web observation is available, record unknown codes and byte counts and date precision. Do not label tool errors as 404 or infer a withheld record from a missing URL. Do not assume check-digit or folder semantics without documentation. Unacquired on-site/withheld records belong in leads or sources, not the hash-required document manifest.

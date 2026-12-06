@@ -54,3 +54,9 @@ This file provides durable repository-based context, not guaranteed permanent Ch
 ## Structure audit checkpoint
 
 At base 377fcbaae08cec39a9dc96f0dc0d0b180064c37d, 187 tracked files and 160 category README placeholders existed; no evidence bytes were present. Owner-directed normalisation removed 170 old programme README paths and replaced them with ten numbered programme READMEs and ten manifest headers. Old paths remain in Git history and the original baseline inventory. No evidence removed. S06 indexed text found but PDF bytes/page screenshot unavailable; prefix CIA-RDP80-01794 relevance unverified. Three discoverability observations added, 11 source leads retained, one new research lead added, zero authenticated original deposits. See latest handover.
+
+## Public acquisition rules
+
+Hash original bytes and verify rights/privacy before push; no unverified generated prose in raw/ or documents.csv. Use a public handle only in retrieved_by. For direct acquisition requests, use a maximum of one request per two seconds, respect rate limits and stop/back off on errors. Record actual HTTP status and bytes in _meta/fetchlog.csv; if only a mediated web observation is available, record unknown codes and byte counts and date precision. Do not label tool errors as 404 or infer a withheld record from a missing URL. Do not assume check-digit or folder semantics without documentation. Unacquired on-site/withheld records belong in leads or sources, not the hash-required document manifest.
+
+Step 1 checkpoint: CIA-RDP80-01794 unconfirmed; one external candidate CIA-RDP80-01794R000100230024-0 in unrelated discussion, not verified; official filtered count unavailable. Owner requests pivot to OPCHRON finding aid if prefix remains thin. Do not move to ARTICHOKE before BLUEBIRD evidence is deposited and reviewed.

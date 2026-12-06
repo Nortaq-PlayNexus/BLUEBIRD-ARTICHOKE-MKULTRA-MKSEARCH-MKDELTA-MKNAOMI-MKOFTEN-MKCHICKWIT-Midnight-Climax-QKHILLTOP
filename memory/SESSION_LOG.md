@@ -22,3 +22,8 @@ Use dated entries with base commit, scope, actual changes, evidence acquisitions
 - Replaced placeholder programme paths with numbered lowercase folders; manifests and controlled vocabulary now define the structure. Added six schemas, chain-of-custody contract, licence, disclaimer, attributes and checkout validator. Root memory and navigation updated.
 - All 11 source leads retained; S06 indexed page text accessible but PDF bytes and page image not acquired. Added three bounded discoverability observations and L011 for unverified prefix relevance. Zero authenticated documents; no claim or relationship rows promoted.
 - Old placeholder paths preserved in Git history; no evidence bytes removed. Local download failed at DNS resolution; direct web PDF redirected. No local CLI auth or validator execution claimed. Next task: obtain original S06 and verify page 2.
+
+## 2026-12-06 | BLUEBIRD Step 1
+
+- Base 8d7e46459a20e42608643d8422f2e398267f0c3c. Official advanced-search redirected; legacy query inaccessible. Exact prefix external searches produced zero confirmed relevant hits; one unverified full ID CIA-RDP80-01794R000100230024-0 from a 2019 discussion, linked PDF inaccessible. No official hit count, no confirmed 404, no original bytes.
+- Added date-precision fetchlog and A004–A007; updated BLUEBIRD README, memory and handover. Added retrieved_by handle column to empty document register and all ten empty manifests, schema v2 and validator. No evidence acquired; validator not executed. Next: OPCHRON finding aid or verified anchors, no sibling walk or ARTICHOKE transition yet.

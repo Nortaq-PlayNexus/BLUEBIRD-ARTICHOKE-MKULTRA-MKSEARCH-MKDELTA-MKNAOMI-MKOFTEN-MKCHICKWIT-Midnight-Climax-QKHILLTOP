@@ -15,3 +15,7 @@ Inspected base HEAD: 377fcbaae08cec39a9dc96f0dc0d0b180064c37d
 3. Commit original bytes to numbered programme/raw, update central document register and manifest, then add supported page-cited claims and relationships. Follow _meta/provenance.md.
 4. Verify S04, S03, S05, S07, S08 and S11 as previously queued. Continue controlled discoverability comparisons (topic, title, exact ID, comparator records).
 5. No local gh authentication or PDF rehash verified. The live repo is public; no publishing script required. Validator has been added but not run on a local checkout by this session. No background task configured.
+
+## Latest Step 1 checkpoint
+
+Official advanced-search URL redirected, legacy search inaccessible, and the only candidate full ID from external search was in an unrelated database-technology discussion. No verified prefix coordinate or official hit count; no sibling walk. Await the offered OPCHRON entry-level finding aid or a verified anchor-derived prefix. Keep BLUEBIRD OPEN. Fetchlog date-only entries record mediated observations, not raw HTTP telemetry. No direct rate-controlled acquisition run performed.
