@@ -14,3 +14,4 @@ record_id,repo_url,commit_sha,programme,confidence
 "cia-rdp70-00058r000100100001-9","https://github.com/ayuxploits/Declassified-archive","7b713d11fc35c59f5e0762d720cb5e05fc9689c4","02-artichoke","unverified"
 "CIA-RDP83-01042R000800010003-1","https://github.com/KLINEKRAFT/black-project-index","47fa2c4452ef982705ae740b44fe228d84c78d45","01-bluebird;02-artichoke;03-mkultra","unverified"
 "CIA-RDP90-00965R000201470001-0","https://github.com/KLINEKRAFT/black-project-index","47fa2c4452ef982705ae740b44fe228d84c78d45","03-mkultra","unverified"
+"CIA-RDP07X00001R000100010001-9","https://github.com/bfineran/CIACR","5282771b1409e18417d0ed89c376e900cf87b581","unassigned","unverified"

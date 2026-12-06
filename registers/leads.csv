@@ -14,3 +14,4 @@
 "L013","01-bluebird","Locate official package or complete library scan of 20–21 September 1977 hearing; verify bytes and catalogue metadata.","S13 S14 S15","open"
 "L014","01-bluebird","Investigate user-supplied NARA RG 263 Executive Registry / OPCHRON finding aid; capture verified NAIDs and access restrictions.","S10","open"
 "L015","cross-programme","Resolve GitHub-discovered CIA IDs using a network-capable client; do not infer trust from mediated errors; see trust_sample.csv","S16 S17 S18 S19 S20 S21 S22","blocked"
+"L016","03-mkultra","Parent tectronics/Project-MKUltra API retry returned 404 on 2026-12-06; visibility/deletion not established. Fork remains skipped.","","blocked"

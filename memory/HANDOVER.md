@@ -27,3 +27,7 @@ L011 closed as an abandoned search method; candidate relevance unverified. Acqui
 ## CIA-only GitHub discovery checkpoint
 
 10 candidate repositories screened (8 metadata trees; 1 fork skipped; 1 empty skipped). No originals downloaded. 15 target-associated candidate IDs copied verbatim; zero NAIDs. All tested landing pages inaccessible or redirected; trust inconclusive, IDs only. Four discovery registers added; existing source, lead and discoverability registers appended in place; document, claim, relationship registers and manifests untouched. No programme transition. Continue with network-capable landing-page verification; do not treat web tool failures as dead links.
+
+## Batch 02 offline gate
+
+Historic checks completed: 12 pass, 18 fail-format, no path failures. CIACR filename coordinate retained unassigned. Parent retry 404 logged as L016. Continue TodayInCIA metadata-only scan at pinned SHA; 366 CSVs in 369-file tree. Local clone blocked by DNS and gh unavailable. Literal regex excludes lower-case rdp; normalized diagnostics do not count as passes. No CIA website retrieval, no evidence bytes.

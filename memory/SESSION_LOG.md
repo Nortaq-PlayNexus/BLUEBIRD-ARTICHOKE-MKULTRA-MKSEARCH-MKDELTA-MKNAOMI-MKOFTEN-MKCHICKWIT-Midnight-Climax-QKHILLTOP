@@ -37,3 +37,8 @@ Use dated entries with base commit, scope, actual changes, evidence acquisitions
 ## 2026-12-06 | CIA-only GitHub discovery batch 1
 
 - Base 28f4e37654b93f600e7a767c43c61f1430aaccd4. 10 candidates screened; bounded tree and metadata-file inspection, not a full corpus enumeration. No PDF/image bytes downloaded. 15 candidate IDs; 0 NAIDs. Trust checks: all unresolved (tool inaccessible or homepage redirect); no definitive dead links. GitHub repository metadata, IDs and trust paths recorded separately from original-document manifest. Scope remains the ten CIA programmes only. Existing registers appended in place where compatible; no originals or findings promoted.
+
+## 2026-12-06 | Batch 02 offline gate checkpoint
+
+- Base 057ddab5352c59f933cff98869371d95b49e95eb. Rechecked 30 prior rows against eight pinned trees (one tree per non-skipped repository); 12 pass, 18 fail-format, 0 fail-path. All paths exist as committed blobs. Appended all results and 30 historical access observations without altering earlier rows. Extracted one CIACR transcript filename ID; unassigned because no programme evidence. Parent API retry 404; lead L016.
+- Local git remote DNS resolution failed; gh not installed. TodayInCIA pinned tree has 366 daily CSVs and 3 non-CSV files. No CIA requests or PDF downloads. Next: process bounded metadata subset and record coverage accurately.
