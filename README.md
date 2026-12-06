@@ -35,3 +35,7 @@ Publicly available does not necessarily mean publicly discoverable. This project
 ## Research standards
 
 See [methodology](methodology/README.md), [source intake](methodology/intake.md) and [contribution guidelines](CONTRIBUTING.md). Evidence, allegations and hypotheses must remain distinct. This archive does not assert successful mind control, present-day programme continuity or guilt by association.
+
+## Project continuity
+
+For future research sessions and AI contributors, start with [AGENTS.md](AGENTS.md) and [project memory](PROJECT_MEMORY.md). The [handover](memory/HANDOVER.md), [session log](memory/SESSION_LOG.md) and [baseline inventory](memory/BASELINE_INVENTORY.tsv) preserve the archive's progress, structure and outstanding work. The live Git tree and central registers remain authoritative.
