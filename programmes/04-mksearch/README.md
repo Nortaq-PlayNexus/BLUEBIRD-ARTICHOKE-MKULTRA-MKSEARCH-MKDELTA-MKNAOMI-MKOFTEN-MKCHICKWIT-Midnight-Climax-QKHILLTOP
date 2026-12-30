@@ -1,4 +1,4 @@
 # 04 — MKSEARCH
 Window: 1964–1972 (CIA newsletter report)
 Scope: Follow-on behavioural research and oversight.
-State: OPEN — 0 dedicated artifacts deposited yet (2026-12-30 consolidation); relevant originals currently filed under programmes discussing them (see classification register). Dedicated deposits remain outstanding.
+State: OPEN — 2 artifacts deposited (latest Phase 2, 2026-12-30); see _meta/phase2-2026-12-30/coverage matrix.

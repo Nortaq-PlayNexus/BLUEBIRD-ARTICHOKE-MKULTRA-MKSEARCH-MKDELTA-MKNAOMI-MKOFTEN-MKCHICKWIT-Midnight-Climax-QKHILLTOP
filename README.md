@@ -47,3 +47,7 @@ For future research sessions and AI contributors, start with [AGENTS.md](AGENTS.
 ## Consolidation audit (2026-12-30)
 
 Local-archive consolidation deposited hash-verified originals re-acquired from recorded public URLs (SHA-256 checked against the local source manifest), canonical transcripts, derived reports and a full audit bundle. Start with [_meta/consolidation-2026-12-30/README.md](_meta/consolidation-2026-12-30/README.md), then the master inventory and provenance registers there. Existing `main` content and the `feed-01` branch were preserved; this work sits on `archive/consolidate-local-research` pending review.
+
+## Phase 2 — primary-source acquisition (2026-12-30)
+
+Branch `research/primary-source-acquisition` adds 147 hash-verified originals (total documents now 193), 12 page-supported claims and 7 sourced relationships. See [_meta/phase2-2026-12-30/](_meta/phase2-2026-12-30/) for the coverage matrix, transcript verification register, acquisition/provenance registers and source-supported timeline. Phase 1 audit bundle remains at [_meta/consolidation-2026-12-30/](_meta/consolidation-2026-12-30/).

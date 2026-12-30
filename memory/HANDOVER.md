@@ -45,3 +45,7 @@ Corrected the prior case-sensitive RDP gate using re.IGNORECASE and uppercase re
 ## Latest checkpoint: local consolidation deposit (2026-12-30)
 
 Branch `archive/consolidate-local-research` from 65324fd. 46 documents deposited hash-verified (see `_meta/consolidation-2026-12-30/provenance-register.tsv`); local `source-originals/` was empty, so originals were re-fetched from manifest URLs (archive.org CIA mirrors, NARA medialz, DoD mirror) and verified byte-for-byte. Next: page-verify transcripts and add claims (L019); acquire juice/meta-identified originals (L018); review branch before merging to main. MKSEARCH/MKOFTEN/MKCHICKWIT/Midnight Climax/QKHILLTOP still have no dedicated deposits.
+
+## Latest checkpoint: Phase 2 primary-source acquisition (2026-12-30)
+
+Branch `research/primary-source-acquisition`. L018/L019 resolved (see PROJECT_MEMORY). Next: L020 image-only transcriptions, L021 MKOFTEN primaries, L022 Midnight Climax records; then review/merge. MKSEARCH/MKOFTEN/MKCHICKWIT/Midnight Climax/QKHILLTOP now have dedicated deposits except Midnight Climax (discussed only).
