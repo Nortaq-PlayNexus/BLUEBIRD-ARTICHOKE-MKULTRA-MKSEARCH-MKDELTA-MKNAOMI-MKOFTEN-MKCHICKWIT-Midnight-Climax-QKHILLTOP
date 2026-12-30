@@ -1,0 +1,137 @@
+TERM "MKULTRA"	TOTAL 55	RECORDS ENUMERATED 55
+7283224	Winter 1986: 10-112-1: The Supreme Court and the Intelligence Source, by Louis J. Dube and Launie M. Ziebell	fileUnit	Unrestricted	Unrestricted	19
+669706668	Central Intelligence Agency, Research Projects	fileUnit	Restricted - Partly	Unrestricted	162
+609243959	JFK-R-07-F6 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	389
+23904151	Radiation [2]	fileUnit	Restricted - Partly	Restricted - Possibly	83
+7283967	Summer 1978: 19-52-1: The Myth of the rogue Elephant Interred, by John Waller	fileUnit	Unrestricted	Unrestricted	9
+623636166	Meeting 4 Transcript - Session 10, March 1, 2011	item	Unrestricted	Unrestricted	1
+655790344	General	fileUnit	Restricted - Partly	Unrestricted	110
+609243321	JFK-R-07-F3 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	201
+278139808	Advisory Committee on Human Radiation Experiments-First Meeting and Startup	fileUnit	Restricted - Partly	Restricted - Possibly	1
+278139827	Advisory Committee on Human Radiation Experiments-Miscellaneous [2]	fileUnit	Restricted - Partly	Restricted - Possibly	1
+278139833	Advisory Committee on Human Radiation Experiments-Presidential Memo- Establishment of Advisory Committee	fileUnit	Restricted - Partly	Restricted - Possibly	1
+278139820	Advisory Committee on Human Radiation Experiments-Markey Report/CIA Report	fileUnit	Restricted - Partly	Restricted - Possibly	1
+278139784	Advisory Committee on Human Radiation Experiments-Anything Congressional [1]	fileUnit	Restricted - Partly	Restricted - Possibly	1
+7283201	Spring 1986: 9-109-1: The Future of Intelligence, by Walter Laqueur	fileUnit	Unrestricted	Unrestricted	14
+502587423	Newspaper Clippings (Binder)  (6 of 11)	fileUnit	Unrestricted	Restricted - Possibly	60
+7283033	Summer 1978: 7-78-1: The Myth of the Rogue Elephant Interred, by John Waller	fileUnit	Unrestricted	Unrestricted	8
+278139781	Advisory Committee on Human Radiation Experiments-Administration's Response to ACHRE Report [2]	fileUnit	Restricted - Partly	Restricted - Possibly	1
+472516373	Persian Gulf-Gulf War Illnesses [4]	fileUnit	Restricted - Possibly	Restricted - Possibly	1
+278139825	Advisory Committee on Human Radiation Experiments-Minutes [4]	fileUnit	Restricted - Partly	Restricted - Possibly	1
+66330306	Judge Bork, Nomination of (4)	fileUnit	Unrestricted	Unrestricted	1
+278139802	Advisory Committee on Human Radiation Experiments-Conference Call Summaries	fileUnit	Restricted - Partly	Restricted - Possibly	1
+472248961	Persian Gulf War Vets [1]	fileUnit	Restricted - Possibly	Restricted - Possibly	154
+472249653	Martino, Andre	fileUnit	Restricted - Possibly	Restricted - Possibly	64
+669706927	Central Intelligence Agency, Helms Interview	fileUnit	Restricted - Partly	Unrestricted	22
+278139778	Advisory Committee on Human Radiation Experiments-October 3, 1995 Event [2]	fileUnit	Restricted - Partly	Restricted - Possibly	1
+278139780	Advisory Committee on Human Radiation Experiments-Administration's Response to ACHRE Report [1]	fileUnit	Restricted - Partly	Restricted - Possibly	1
+278139792	Advisory Committee on Human Radiation Experiments-Clips [2]	fileUnit	Restricted - Partly	Restricted - Possibly	1
+669706324	Central Intelligence Agency, Records Search	fileUnit	Restricted - Partly	Unrestricted	318
+26416381	Nasopharyngeal Radiation	fileUnit	Restricted - Partly	Restricted - Possibly	1
+26416362	IAWG [Interagency Working Group] - NBAC [National Bioethics Advisory Commission]	fileUnit	Restricted - Partly	Restricted - Possibly	1
+26416176	Agendas/Briefing Papers	fileUnit	Restricted - Partly	Restricted - Possibly	1
+278139842	Advisory Committee on Human Radiation Experiments-Working Groups/Committees	fileUnit	Restricted - Partly	Restricted - Possibly	1
+312196355	Chron Files December 3-9, 1995 [3]	fileUnit	Restricted - Partly	Restricted - Possibly	1
+74887481	[Email Database of Correspondence Sent to David G. Marwell, Executive Director of the Assassination Records Review Board]	fileUnit	Restricted - Partly	Unrestricted	1
+278139804	Advisory Committee on Human Radiation Experiments-Early Talking Points	fileUnit	Restricted - Partly	Restricted - Possibly	1
+295123624	Advisory Committee on Human Radiation Experiements:  Final Report, October 1995	item	Unrestricted	Unrestricted	1
+7564941	Various newspaper and magazine clippings of articles relating to JFK, Jim Garrison, individuals under investigation, Martin Luther King, and other topics that interested Garrison. Also, includes excerpts from books regarding the JFK assassination and some	fileUnit	Unrestricted	Restricted - Possibly	386
+278139796	Advisory Committee on Human Radiation Experiments-Clips [6]	fileUnit	Restricted - Partly	Restricted - Possibly	1
+26416237	Comments on Report [2]	fileUnit	Restricted - Partly	Restricted - Possibly	1
+122241876	[07/24/1999 – 07/25/1999]	fileUnit	Restricted - Partly	Restricted - Possibly	1
+26416236	Comments on Report [1]	fileUnit	Restricted - Partly	Restricted - Possibly	1
+74887477	[Email Database of Eileen Sullivan, Press and Public Affairs Officer of the Assassination Records Review Board]	fileUnit	Restricted - Partly	Unrestricted	9
+609243523	JFK-R-07-F4 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	255
+295123626	Advisory Committee on Human Radiation Experiements: Final Report, October 1995: Supplemental Volume 2a: Sources and Documentation Appendices	item	Unrestricted	Unrestricted	1
+617135243	[Data File: ARRB Investigations Database]	fileUnit	Restricted - Partly	Unrestricted	10
+74887465	[Email Database of the Assassination Records Review Board]	fileUnit	Restricted - Partly	Unrestricted	46
+74887461	[Email Database of Correspondence Regarding Subjects of the Assassination Records Review Board]	fileUnit	Restricted - Partly	Unrestricted	25
+74887457	[Email Database of Thomas E.  Samoluk, Deputy Director and Associate Director for Communications of the Assassination Records Review Board]	fileUnit	Restricted - Partly	Unrestricted	12
+294546691	We're # 1 . . . in the Morning, 1/94	fileUnit	Unrestricted	Restricted - Possibly	316
+835400	MKULTRA	fileUnit	Restricted - Possibly	Unrestricted	0
+835723	MKULTRA	fileUnit	Restricted - Possibly	Unrestricted	0
+833702	MKULTRA	fileUnit	Restricted - Possibly	Unrestricted	0
+823421	MKULTRA	fileUnit	Restricted - Possibly	Unrestricted	0
+294523813	Subject Files of Attorney General Griffin Bell	series	Restricted - Fully	Unrestricted	0
+645728	Memorandums, Correspondence, Reports, and Notes of Manuel Legaspi	series	Restricted - Partly	Restricted - Possibly	0
+
+TERM "PROJECT MKULTRA"	TOTAL 6	RECORDS ENUMERATED 6
+669706668	Central Intelligence Agency, Research Projects	fileUnit	Restricted - Partly	Unrestricted	162
+278139820	Advisory Committee on Human Radiation Experiments-Markey Report/CIA Report	fileUnit	Restricted - Partly	Restricted - Possibly	1
+609243959	JFK-R-07-F6 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	389
+669706324	Central Intelligence Agency, Records Search	fileUnit	Restricted - Partly	Unrestricted	318
+74887457	[Email Database of Thomas E.  Samoluk, Deputy Director and Associate Director for Communications of the Assassination Records Review Board]	fileUnit	Restricted - Partly	Unrestricted	12
+295123626	Advisory Committee on Human Radiation Experiements: Final Report, October 1995: Supplemental Volume 2a: Sources and Documentation Appendices	item	Unrestricted	Unrestricted	1
+
+TERM "MK-ULTRA"	TOTAL 17	RECORDS ENUMERATED 17
+623632989	Letter from Valerie H. Bonham to Commenter, July 27, 2011	item	Unrestricted	Unrestricted	1
+502585346	Kirkland, Gelsey	fileUnit	Unrestricted	Restricted - Possibly	12
+623636188	Meeting 5 Transcript - Session 6, May 18, 2011	item	Unrestricted	Unrestricted	1
+7283099	Fall 1981: 8-91-1 An Interview with Richard Helms, by David Frost	fileUnit	Unrestricted	Unrestricted	31
+522047172	89-DL-60165, Volume 5, Serials 180-267	fileUnit	Restricted - Partly	Restricted - Possibly	733
+122241876	[07/24/1999 – 07/25/1999]	fileUnit	Restricted - Partly	Restricted - Possibly	1
+17615766	[White House News Reports – November 29 1994]	fileUnit	Restricted - Partly	Restricted - Possibly	154
+34615217	535371	fileUnit	Restricted - Partly	Restricted - Possibly	1
+278139797	Advisory Committee on Human Radiation Experiments-Clips	fileUnit	Restricted - Partly	Restricted - Possibly	1
+669702997	Leads from the Research Community	fileUnit	Unrestricted	Restricted - Possibly	605
+669706324	Central Intelligence Agency, Records Search	fileUnit	Restricted - Partly	Unrestricted	318
+7564941	Various newspaper and magazine clippings of articles relating to JFK, Jim Garrison, individuals under investigation, Martin Luther King, and other topics that interested Garrison. Also, includes excerpts from books regarding the JFK assassination and some	fileUnit	Unrestricted	Restricted - Possibly	386
+617135243	[Data File: ARRB Investigations Database]	fileUnit	Restricted - Partly	Unrestricted	10
+669710136	8.4.2 Privacy - Research	fileUnit	Unrestricted	Unrestricted	456
+258228113	Trademark Official Gazette, March 12, 2002	item	Unrestricted	Unrestricted	1
+258228547	Trademark Official Gazette, February 19, 2008	item	Unrestricted	Unrestricted	1
+258228569	Trademark Official Gazette, May 6, 2008	item	Unrestricted	Unrestricted	1
+
+TERM "PROJECT ARTICHOKE"	TOTAL 6	RECORDS ENUMERATED 6
+7283033	Summer 1978: 7-78-1: The Myth of the Rogue Elephant Interred, by John Waller	fileUnit	Unrestricted	Unrestricted	8
+609243321	JFK-R-07-F3 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	201
+7283967	Summer 1978: 19-52-1: The Myth of the rogue Elephant Interred, by John Waller	fileUnit	Unrestricted	Unrestricted	9
+609243959	JFK-R-07-F6 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	389
+295123626	Advisory Committee on Human Radiation Experiements: Final Report, October 1995: Supplemental Volume 2a: Sources and Documentation Appendices	item	Unrestricted	Unrestricted	1
+506175361	Number 677	fileUnit	Unrestricted	Unrestricted	1628
+
+TERM "PROJECT BLUEBIRD"	TOTAL 7	RECORDS ENUMERATED 7
+7283033	Summer 1978: 7-78-1: The Myth of the Rogue Elephant Interred, by John Waller	fileUnit	Unrestricted	Unrestricted	8
+7283967	Summer 1978: 19-52-1: The Myth of the rogue Elephant Interred, by John Waller	fileUnit	Unrestricted	Unrestricted	9
+609243321	JFK-R-07-F3 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	201
+669706668	Central Intelligence Agency, Research Projects	fileUnit	Restricted - Partly	Unrestricted	162
+461458487	Correspondence and Miscellaneous File Relating to Special Report No. 14	fileUnit	Unrestricted	Unrestricted	56
+606947954	1930 (Greenwood - Lyon Counties)	fileUnit	Unrestricted	Unrestricted	3060
+506011383	Number 565	fileUnit	Unrestricted	Unrestricted	1443
+
+TERM "MKDELTA"	TOTAL 7	RECORDS ENUMERATED 7
+609243959	JFK-R-07-F6 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	389
+609243321	JFK-R-07-F3 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	201
+23904151	Radiation [2]	fileUnit	Restricted - Partly	Restricted - Possibly	83
+446394277	CIA-Bad Journalism-Examples of Errors, Falsehoods, etc. [1976-1977]	fileUnit	Restricted - Possibly	Unrestricted	1
+609243523	JFK-R-07-F4 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	255
+669706668	Central Intelligence Agency, Research Projects	fileUnit	Restricted - Partly	Unrestricted	162
+295123624	Advisory Committee on Human Radiation Experiements:  Final Report, October 1995	item	Unrestricted	Unrestricted	1
+
+TERM "MKNAOMI"	TOTAL 7	RECORDS ENUMERATED 7
+609243321	JFK-R-07-F3 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	201
+7283033	Summer 1978: 7-78-1: The Myth of the Rogue Elephant Interred, by John Waller	fileUnit	Unrestricted	Unrestricted	8
+7283967	Summer 1978: 19-52-1: The Myth of the rogue Elephant Interred, by John Waller	fileUnit	Unrestricted	Unrestricted	9
+609243959	JFK-R-07-F6 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	389
+7564941	Various newspaper and magazine clippings of articles relating to JFK, Jim Garrison, individuals under investigation, Martin Luther King, and other topics that interested Garrison. Also, includes excerpts from books regarding the JFK assassination and some	fileUnit	Unrestricted	Restricted - Possibly	386
+669706668	Central Intelligence Agency, Research Projects	fileUnit	Restricted - Partly	Unrestricted	162
+74887465	[Email Database of the Assassination Records Review Board]	fileUnit	Restricted - Partly	Unrestricted	46
+
+TERM "MKSEARCH"	TOTAL 4	RECORDS ENUMERATED 4
+472249653	Martino, Andre	fileUnit	Restricted - Possibly	Restricted - Possibly	64
+23904151	Radiation [2]	fileUnit	Restricted - Partly	Restricted - Possibly	83
+295123624	Advisory Committee on Human Radiation Experiements:  Final Report, October 1995	item	Unrestricted	Unrestricted	1
+295123626	Advisory Committee on Human Radiation Experiements: Final Report, October 1995: Supplemental Volume 2a: Sources and Documentation Appendices	item	Unrestricted	Unrestricted	1
+
+TERM "MKOFTEN"	TOTAL 0	RECORDS ENUMERATED 0
+
+TERM "MKCHICKWIT"	TOTAL 0	RECORDS ENUMERATED 0
+
+TERM "PROJECT CHATTER"	TOTAL 6	RECORDS ENUMERATED 6
+257080178	1940 (Columbia [part] - Elbert Counties) (2 of 2)	fileUnit	Unrestricted	Unrestricted	1266
+511802604	Number 2024	fileUnit	Unrestricted	Unrestricted	2563
+511458035	Number 1893	fileUnit	Unrestricted	Unrestricted	2460
+257239513	1931 (McDonough - White Counties) (3 of 3)	fileUnit	Unrestricted	Unrestricted	102
+257236511	1931 (McDonough - White Counties) (1 of 3)	fileUnit	Unrestricted	Unrestricted	1500
+257078677	1940 (Columbia [part] - Elbert Counties) (1 of 2)	fileUnit	Unrestricted	Unrestricted	1500
+

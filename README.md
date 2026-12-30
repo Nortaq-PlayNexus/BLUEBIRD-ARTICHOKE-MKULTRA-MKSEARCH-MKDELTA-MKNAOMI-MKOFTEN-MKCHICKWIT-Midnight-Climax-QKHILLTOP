@@ -6,7 +6,7 @@ I've dedicated time to tracking down, gathering and organising declassified gove
 
 Publicly available does not necessarily mean publicly discoverable. This project is intended to support historical accountability, transparency and evidence preservation.
 
-> **Archive status:** Initial structure and source leads. Original PDFs have not yet been deposited or individually authenticated. Categories are instantiated only when actual material exists. See the controlled vocabulary.
+> **Archive status:** Structure, source leads and first original deposits (2026-12-30 consolidation, branch `archive/consolidate-local-research`): 46 hash-verified originals deposited with provenance; transcripts/analysis/finding-aids in `programmes/*/transcripts|analysis/` and `_meta/consolidation-2026-12-30/`. Page-level verification and claims remain outstanding (leads L018–L019). Categories are instantiated only when actual material exists. See the controlled vocabulary.
 
 ## Programme directory
 
@@ -43,3 +43,7 @@ For future research sessions and AI contributors, start with [AGENTS.md](AGENTS.
 ## Archive contract
 
 [Register schemas](_meta/schema), [controlled vocabulary](_meta/vocab.csv), [provenance](_meta/provenance.md), [licence](LICENSE), and [disclaimer](DISCLAIMER.md). Programme manifests are filtered views of the central document register. Run `python tools/validate_archive.py` in a checkout before evidence commits. The archive is already published; do not rerun an initialisation/publish script.
+
+## Consolidation audit (2026-12-30)
+
+Local-archive consolidation deposited hash-verified originals re-acquired from recorded public URLs (SHA-256 checked against the local source manifest), canonical transcripts, derived reports and a full audit bundle. Start with [_meta/consolidation-2026-12-30/README.md](_meta/consolidation-2026-12-30/README.md), then the master inventory and provenance registers there. Existing `main` content and the `feed-01` branch were preserved; this work sits on `archive/consolidate-local-research` pending review.

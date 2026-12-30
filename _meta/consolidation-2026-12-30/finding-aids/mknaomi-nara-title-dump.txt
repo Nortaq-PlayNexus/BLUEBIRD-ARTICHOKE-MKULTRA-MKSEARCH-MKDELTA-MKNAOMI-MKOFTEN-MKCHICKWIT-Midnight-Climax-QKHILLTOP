@@ -1,0 +1,9 @@
+TERM "MKNAOMI"	TOTAL 7	RECORDS ENUMERATED 7
+609243321	JFK-R-07-F3 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	201
+7283033	Summer 1978: 7-78-1: The Myth of the Rogue Elephant Interred, by John Waller	fileUnit	Unrestricted	Unrestricted	8
+7283967	Summer 1978: 19-52-1: The Myth of the rogue Elephant Interred, by John Waller	fileUnit	Unrestricted	Unrestricted	9
+609243959	JFK-R-07-F6 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	389
+7564941	Various newspaper and magazine clippings of articles relating to JFK, Jim Garrison, individuals under investigation, Martin Luther King, and other topics that interested Garrison. Also, includes excerpts from books regarding the JFK assassination and some	fileUnit	Unrestricted	Restricted - Possibly	386
+669706668	Central Intelligence Agency, Research Projects	fileUnit	Restricted - Partly	Unrestricted	162
+74887465	[Email Database of the Assassination Records Review Board]	fileUnit	Restricted - Partly	Unrestricted	46
+

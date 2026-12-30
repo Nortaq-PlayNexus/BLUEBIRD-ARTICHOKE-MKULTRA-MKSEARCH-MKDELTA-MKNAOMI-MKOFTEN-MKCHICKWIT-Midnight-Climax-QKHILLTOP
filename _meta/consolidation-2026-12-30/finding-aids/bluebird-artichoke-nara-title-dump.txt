@@ -1,0 +1,17 @@
+TERM "PROJECT ARTICHOKE"	TOTAL 6	RECORDS ENUMERATED 6
+7283033	Summer 1978: 7-78-1: The Myth of the Rogue Elephant Interred, by John Waller	fileUnit	Unrestricted	Unrestricted	8
+609243321	JFK-R-07-F3 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	201
+7283967	Summer 1978: 19-52-1: The Myth of the rogue Elephant Interred, by John Waller	fileUnit	Unrestricted	Unrestricted	9
+609243959	JFK-R-07-F6 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	389
+295123626	Advisory Committee on Human Radiation Experiements: Final Report, October 1995: Supplemental Volume 2a: Sources and Documentation Appendices	item	Unrestricted	Unrestricted	1
+506175361	Number 677	fileUnit	Unrestricted	Unrestricted	1628
+
+TERM "PROJECT BLUEBIRD"	TOTAL 7	RECORDS ENUMERATED 7
+7283033	Summer 1978: 7-78-1: The Myth of the Rogue Elephant Interred, by John Waller	fileUnit	Unrestricted	Unrestricted	8
+7283967	Summer 1978: 19-52-1: The Myth of the rogue Elephant Interred, by John Waller	fileUnit	Unrestricted	Unrestricted	9
+609243321	JFK-R-07-F3 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	201
+669706668	Central Intelligence Agency, Research Projects	fileUnit	Restricted - Partly	Unrestricted	162
+461458487	Correspondence and Miscellaneous File Relating to Special Report No. 14	fileUnit	Unrestricted	Unrestricted	56
+606947954	1930 (Greenwood - Lyon Counties)	fileUnit	Unrestricted	Unrestricted	3060
+506011383	Number 565	fileUnit	Unrestricted	Unrestricted	1443
+

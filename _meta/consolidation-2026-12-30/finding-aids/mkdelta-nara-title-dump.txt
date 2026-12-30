@@ -1,0 +1,9 @@
+TERM "MKDELTA"	TOTAL 7	RECORDS ENUMERATED 7
+609243959	JFK-R-07-F6 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	389
+609243321	JFK-R-07-F3 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	201
+23904151	Radiation [2]	fileUnit	Restricted - Partly	Restricted - Possibly	83
+446394277	CIA-Bad Journalism-Examples of Errors, Falsehoods, etc. [1976-1977]	fileUnit	Restricted - Possibly	Unrestricted	1
+609243523	JFK-R-07-F4 Church Committee Testimony	fileUnit	Unrestricted	Unrestricted	255
+669706668	Central Intelligence Agency, Research Projects	fileUnit	Restricted - Partly	Unrestricted	162
+295123624	Advisory Committee on Human Radiation Experiements:  Final Report, October 1995	item	Unrestricted	Unrestricted	1
+

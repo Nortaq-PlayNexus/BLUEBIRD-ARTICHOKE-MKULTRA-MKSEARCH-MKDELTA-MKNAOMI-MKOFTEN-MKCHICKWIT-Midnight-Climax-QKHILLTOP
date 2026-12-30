@@ -1,0 +1,292 @@
+repo_path	size_bytes	sha256	document_id	verification
+programmes/01-bluebird/raw/00148333.pdf	55667	f12ff133f17fec749a200a97d2f1768006d84c67680067458529164dc151c301	D001	hash-verified-vs-manifest
+programmes/01-bluebird/raw/00149524.pdf	193926	d19c42e794ad812f9f882df61bf9caeca3da56f7ea563522b98460cbe159f834	D002	hash-verified-vs-manifest
+programmes/01-bluebird/raw/00149617.pdf	344706	49660bd8acd686af7ee00d32874a9d2a7c812cbad45e33035df3b2dd175f8368	D003	hash-verified-vs-manifest
+programmes/01-bluebird/raw/01434879.pdf	282687	6187a55a43b6c1a2650827a3e5609862ca91d586e0b0101a1725c0c6c112b8e6	D004	hash-verified-vs-manifest
+programmes/01-bluebird/raw/CIA-RDP83-01042R000800010003-1.pdf	1386267	67fde3ee0f113ad19f742a9abff3c5d0be0f37f17e4bbc36a63cc4a9c63fe76c	D005	hash-verified-vs-manifest
+programmes/01-bluebird/raw/F3_472752610-058-03_0067.tif	15074174	05d6e95e17d04c376868e57b8213e2fed371ff15e7521a07dc04b54874e28721	D006	hash-verified-vs-manifest
+programmes/01-bluebird/raw/F3_472752610-058-03_0073.tif	14924712	4e496f549ac7516b536c24d585747757399fc69042c9ee2cd8931d8970327aee	D007	hash-verified-vs-manifest
+programmes/01-bluebird/raw/F3_472752610-058-03_0075.tif	16341388	c911cad416c7ad2a905429fbabdf99bc6f065b4f5ce3b48d2749afc77fea913a	D008	hash-verified-vs-manifest
+programmes/01-bluebird/raw/F3_472752610-058-03_0121.tif	17268630	762340f9d0d3447f5f94e4a904e716d19ed565681e4a924f5786030e8522cec6	D009	hash-verified-vs-manifest
+programmes/01-bluebird/raw/F3_472752610-058-03_0155.tif	15352306	c8f2abab20de2c31eaad6a3eafa75539cc44e9f01384fca8270dc3ddcdfd81d9	D010	hash-verified-vs-manifest
+programmes/02-artichoke/raw/00144765.pdf	668088	0e536b1e08c8d742666be7807f71ec15b2452bb192a74a27afdbd786f3632402	D011	hash-verified-vs-manifest
+programmes/02-artichoke/raw/00146151.pdf	299516	3f0b8c213916b55d157166dc05d3546265a8b3dedcd2d5a7709b5faeb1557f4b	D012	hash-verified-vs-manifest
+programmes/02-artichoke/raw/00149463.pdf	461546	248e7524a0a65b231c9d43957df8fe015fe9bae3bb9472644d0c45ec300fa026	D013	hash-verified-vs-manifest
+programmes/02-artichoke/raw/CIA-RDP81-00261R000300050005-3.pdf	420234	cce69ffb085401f68b584345c84996d61c0ca97785f3734ab7fdd4b1687df66e	D014	hash-verified-vs-manifest
+programmes/03-mkultra/raw/00146197.pdf	100468	6db40406722164572388ab6357485b3696037777cb4395206e3c9a3e8a45407f	D015	hash-verified-vs-manifest
+programmes/03-mkultra/raw/00163357.pdf	7298420	41a48f058df85b4966df4dea520c51348f326fdb906e2b5157bfde2e0f149ca3	D016	hash-verified-vs-manifest
+programmes/03-mkultra/raw/02-A-0846_Experimentation_Programs.pdf	1074608	eded5af3bad22ef9c221590bb76d27b53affa215c15f3d8e4fceb8249e98a884	D017	hash-verified-vs-manifest
+programmes/03-mkultra/raw/06767515.pdf	2003143	e3fb8e9b1c3da019762d9a03bde9126391c2fd3b876eb9de8a2bda4698ff6266	D018	hash-verified-vs-manifest
+programmes/03-mkultra/raw/cia-senate-mkultra.pdf	481988	57d334b4b079c5c2539dc9d456cfc62644bccbad7773d52579097262e7fbc954	D019	local-copy-hashed
+programmes/05-mkdelta/raw/00146152.pdf	65380	83d8896bd8530830b960a06dbe27546c47e2a541f3a943ba6cba396976b78e59	D020	hash-verified-vs-manifest
+programmes/05-mkdelta/raw/00146164.pdf	64143	6b4a53b89b498e57db1834dfaf1672987c50b074e9108d32a56f7fce0c54a665	D021	hash-verified-vs-manifest
+programmes/05-mkdelta/raw/00146202.pdf	91712	d94045b1eceb01c9bf1858382feae096c803ec19dc26287b728f9570d61c50d8	D022	hash-verified-vs-manifest
+programmes/05-mkdelta/raw/01434878.pdf	1226696	e0684c7d37fe12a5024e5c92dab1f01ca59422bbf5f78cbc57fa1594948958c5	D023	hash-verified-vs-manifest
+programmes/05-mkdelta/raw/ARRB_338449-001-003-0151.tif	12239926	68f3fa2769d424e780ff0eef89a92bc320e88c1a0baddc4490023eb1d38f0297	D024	hash-verified-vs-manifest
+programmes/05-mkdelta/raw/F3_472752610-058-03_0107.tif	15040178	57023d40a52a5351430f69795050dde3df145d3e09d507f3d7b3c8b5e3527a34	D025	hash-verified-vs-manifest
+programmes/05-mkdelta/raw/F4_472752610-058-04_0213.tif	18800502	5c63ce4ada9c149efa5bd9f2c44d07a66d2a01c75b1148ff54a9604d54bb887f	D026	hash-verified-vs-manifest
+programmes/05-mkdelta/raw/F6_472752610-058-06_0157.tif	18773858	4d4599c8827aed83f8701788320b8eb82ad59b8294f99de8c98da9b1f4ba6cb7	D027	hash-verified-vs-manifest
+programmes/05-mkdelta/raw/F6_472752610-058-06_0159.tif	18646356	0baa64f08e57154e73614cdf40958cb0c24017354c9993980caf12a5a7f45034	D028	hash-verified-vs-manifest
+programmes/05-mkdelta/raw/F6_472752610-058-06_0163.tif	15714004	4e67fee19ab5f8ea285ac3a756abca3be40964a5402f181c5957d6cc4026876e	D029	hash-verified-vs-manifest
+programmes/05-mkdelta/raw/F6_472752610-058-06_0165.tif	18576794	bb9341ceaa1f7b68991f7f54f2f35d17ff5dff6c174ccd5f99a21e03610242bf	D030	hash-verified-vs-manifest
+programmes/05-mkdelta/raw/F6_472752610-058-06_0169.tif	15622108	d52ecc48fcd600a93ab9a852563a9b0214baf7fc46eee85c2946e65d225cee12	D031	hash-verified-vs-manifest
+programmes/05-mkdelta/raw/F6_472752610-058-06_0171.tif	18368064	cb378d6d532dceced073ac95d2f52884159f30b1e81371cad99e6e77c6838c10	D032	hash-verified-vs-manifest
+programmes/05-mkdelta/raw/F6_472752610-058-06_0173.tif	18373162	b58b56a683745f5b4efb911e54cc7ce26d5ca264b6e6f72f9b9373dd8b547321	D033	hash-verified-vs-manifest
+programmes/05-mkdelta/raw/F6_472752610-058-06_0179.tif	17065448	14c084b33137275effdc600876535bd67354b43c2b78d330e9b8e9305c4fa2b2	D034	hash-verified-vs-manifest
+programmes/05-mkdelta/raw/F6_472752610-058-06_0299.tif	18174604	5cbb786facb13e9dd643aedb4e4114db51a56d4d081eb170fbe2a5177d675d09	D035	hash-verified-vs-manifest
+programmes/06-mknaomi/raw/00146120.pdf	197849	b3522348839ce8126d978f3ec55b4971ae679bcb94d6ae315b22c5a12798af9e	D036	hash-verified-vs-manifest
+programmes/06-mknaomi/raw/00146143.pdf	206501	5a9818204de6ea7b43f3407ccee53536762289e40cb1c26285f382c901056b6c	D037	hash-verified-vs-manifest
+programmes/06-mknaomi/raw/00146162.pdf	73275	d215cea6fa441dbecc12cd5db897d4e53cc3a77bb14b1c1c94fcd56ced72b14c	D038	hash-verified-vs-manifest
+programmes/06-mknaomi/raw/00146172.pdf	304802	dc1b7b9ab2e7e0e699d711243f0fdf6d5765fda069ab48a8de5c962e75e8e6db	D039	hash-verified-vs-manifest
+programmes/06-mknaomi/raw/00146181.pdf	204938	fc0863e41d1148e922ca94ba5c388f6e6a95f79fc2637f7eed78a5efffa2c330	D040	hash-verified-vs-manifest
+programmes/06-mknaomi/raw/ARRB_338449-001-003-0159.tif	12812680	9430462406ed23b0f8fe28f9e2969c535d58e4623def347d7666fa25af2b5c08	D041	hash-verified-vs-manifest
+programmes/06-mknaomi/raw/F3_472752610-058-03_0159.tif	16826428	384025652148c77c034fae1d80c81da9c019673d9f92ab06c793384079d3f74b	D042	hash-verified-vs-manifest
+programmes/06-mknaomi/raw/F6_472752610-058-06_0101.tif	18779808	30b6a40debcdd13d2ed9a787006403424bda235529a086d4a4121737780cb569	D043	hash-verified-vs-manifest
+programmes/06-mknaomi/raw/F6_472752610-058-06_0103.tif	17467802	7f151cfc55ed2b4bf32931f21bf3bb0c90a9f9b8124690173e63087bf621698b	D044	hash-verified-vs-manifest
+programmes/06-mknaomi/raw/F6_472752610-058-06_0105.tif	17122576	b9c279c7053ae2718b2c383726f90f2f10ffe3a34c30823e958b87837e4d408a	D045	hash-verified-vs-manifest
+programmes/06-mknaomi/raw/F6_472752610-058-06_0139.tif	15839500	fb08f8d19a5b75283a17c432614f7dc93e859775a539c6a85345c6cd6ae4a166	D046	hash-verified-vs-manifest
+programmes\02-artichoke\transcripts\00144765.txt	27747	7c626994df8d900452407a0dc4d6cf7d8be2b73e685453183d6e25b32a4160e2	D011	transcript-of-00144765
+programmes\02-artichoke\transcripts\00146151.txt	11939	4f4bf645b73ee0d239efb1244c5f3ed0f1437fab4b5a4e10ee045668cd810939	D012	transcript-of-00146151
+programmes\05-mkdelta\transcripts\00146152.txt	2730	f38d47cf996de2a7307a93fd668e36aeea8e0153146c7e29aa572e0b289ae279	D020	transcript-of-00146152
+programmes\05-mkdelta\transcripts\00146164.txt	2005	da9a44a662c4e91dd0dd380aec75e4166af376b26efce5b1843d8cf1b9200cca	D021	transcript-of-00146164
+programmes\03-mkultra\transcripts\00146197.txt	3078	9bf60ff053901a444bd81e75f95a4857a7d03a4174e1ff408f6a472bc29d39ac	D015	transcript-of-00146197
+programmes\05-mkdelta\transcripts\00146202.txt	1481	d3b3a52b23a49a2ce7d0a3b1aca4e4701182f4d0d557868a0073b3cb02bc073e	D022	transcript-of-00146202
+programmes\01-bluebird\transcripts\00148333.txt	1056	68fb277377bc72350c11bd1890146fd6c72f7e7d26c28a664491951508f21488	D001	transcript-of-00148333
+programmes\02-artichoke\transcripts\00149463.txt	16652	485c4a3afff84f616a8de7781122cf8beb20dc8042b1e6494d955cf4cf274492	D013	transcript-of-00149463
+programmes\01-bluebird\transcripts\00149524.txt	718	1742f71e3c41e0a3e295daf73bc49abe1e91259961514972776c39635b96af87	D002	transcript-of-00149524
+programmes\01-bluebird\transcripts\00149617.txt	11739	4caa4428beb48ba9bacdac48f93e015cd297669fe49c12d2d9d4066976bfb41b	D003	transcript-of-00149617
+programmes\03-mkultra\transcripts\00163357.txt	394114	3816f3cd6b1aa249d186d7a1afda787fe6c38ef24331e12fe1e8948155a4f66b	D016	transcript-of-00163357
+programmes\05-mkdelta\transcripts\01434878.txt	27201	149c2f5519acb17ebad248939e1a66a2df278b1edf6f9c27d878a685e66887f1	D023	transcript-of-01434878
+programmes\01-bluebird\transcripts\01434879.txt	9905	7ad2015ca2a693a1daa79c168001c862ad91f3629d98c49efda4bad808d29439	D004	transcript-of-01434879
+programmes\03-mkultra\transcripts\02-A-0846_Experimentation_Programs.txt	27266	e7c5ef13473024bd13d3d80a79c85cc322cdde45d4933963ae87b62cafce721d	D017	transcript-of-02-A-0846_Experimentation_Programs
+programmes\03-mkultra\transcripts\06767515.txt	68742	a227a1d8124413e5f33cdab0b86142500430782d83c7590900ad8566a0fa2ea4	D018	transcript-of-06767515
+programmes\02-artichoke\transcripts\CIA-RDP81-00261R000300050005-3.txt	255	589435c59e8a5094238927fcb1f890c352edc278b11370babc5ab4a09e8a351b	D014	transcript-of-CIA-RDP81-00261R000300050005-3
+programmes\01-bluebird\transcripts\CIA-RDP83-01042R000800010003-1.txt	255	16ada2b2c0ee147706782ebeb97369525e0eb1f948d2ce1868539e6846e2b134	D005	transcript-of-CIA-RDP83-01042R000800010003-1
+programmes\03-mkultra\transcripts\cia-senate-mkultra.txt	574439	4f64e49266e60ffa5e6fab8a2d82df3949318d2f752646424e32278e8856732e	D019	transcript-of-cia-senate-mkultra
+programmes/03-mkultra/analysis/mkultra-report.md	21391	ca7899d9a357ad0ffa882d82b64f9a7c44b1928fc48341187a701c9213e6fc08		derived-report
+programmes/05-mkdelta/analysis/mkdelta-report.md	22117	eb967123a03d3fa1ce9f98cdba234e7280e7f39da572a62344adedeab3db6f3b		derived-report
+programmes/06-mknaomi/analysis/mknaomi-report.md	28724	90c424f7de5f3cebfbf661c97f72cd1f1b0a546335f338aef36b8f39ac0e6cdc		derived-report
+programmes/02-artichoke/analysis/bluebird-artichoke-report.md	15600	503b72e8925b4123510235813fdb36e8831a82bca9723508ed5fa7fa3dd18747		derived-report
+_meta\consolidation-2026-12-30\finding-aids\source-originals-manifest.tsv	32805	b997a5494652b4f72f393e92d30c9b8d40b61d61b7a977372dd932615017307a		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\register_hits.txt	1145710	0c7ff386b697e2985a7d8ea8eb4ae2f5bed2ce4c9dad0db5ebbb708a38177c60		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\nara-ocr-hit-index.tsv	74183	8594cf7a90445e35165c26aa04e3516adf74c8c791b19a99d759ede49abc6623		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\selected_contexts.txt	199564	c085345055a17a5db62342dec68f373505ef0b513adb7db241bb4ab7f73d9905		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\all_contexts.txt	90276	db63b047925e985efb0ff42ae1cf4f95275fb53f71eca131e378f0a073e2fa41		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\research_hit_text.txt	34168	90e4755931c1c2ca359158c91b37d0186ba85e6340d5063b875eb2df2c107ef7		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\hit_frames.txt	10506	0d5c6b06e767953d6ffe2541b042bffffe848fd411f337bb09716c2c07802325		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\metadata_report.txt	45238	7efe5b94b08513c521a46153575bc3590ae4a2f9a9fa386334f3eda57b82da52		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\bluebird-artichoke-nara-title-dump.txt	1492	d5341d068c57109a24b730a4c4be9a7639f47abe9366c4ad0fceb978be496f41		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\mkdelta-nara-title-dump.txt	745	c0c117ac206a584f67fb5108098d7eed52dab73bd740a79c0f8d7d88af506fea		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\mknaomi-nara-title-dump.txt	1003	fd6d02bfb1d58c0868dc34afaa93fe558057f6f50142c95de658d835149029b2		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\nara-exact-title-dump.txt	13735	8f13a4c0d97c225ad15190e52b1df2e2dcb9be168fcceaf4e6836a82f2d9bb28		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\research_urls.txt	4876	aec5fb4a4ce4aa652868758c564f24dcfc28a8aff709e3e9bb7d5dab27393a23		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\nara-ocr-hits.txt	131572	b59bb7372ad0de320d105222775cf8bda82158824b2bc51b1e5b3deb79f4aa28		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\brief-summaries-of-cia-mkultra-subprojects.json	6542	48c3c0e5061ca2d84d6ff99dffb3224cb86ee202712e2dd025040cc6f1a436dc		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00144817.json	59632	3a7f7cddea890209cfbc80e7015a96c0ed4614ce7b5502318978f1f31dedeeca		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00144820.json	26892	5e029327d85465a96c9d4ebbc9022f1ea72074338ae18ce8f892066afd1712ed		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00144828.json	6625	9c4857ed737a2ca93f4905ed98815ebee089a3f0bb3b3743b2619056bc7c4eb2		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00144829.json	7383	c7541ff2053ae1362f44201045389f555799d3dfb4caf113d5119cc78a81bf9b		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00144832.json	7060	631f1d10226930fcaf67df7651323245e8487c20a46b8198cdeb655a1d71914b		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00144833.json	6747	65ad2c3a9560d6f99d682b8064c18cf2c953455f48dbcfa965a0af4824288081		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00144896.json	8017	3b49edb5a5c260e833a82b68aef58f801f1f4e1a356719d1cc71d96e7cec9dce		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00144898.json	13817	2acde700cbe49b09e94f08baaf22f72a1d28a227853fa03d0719f789dfd1ca55		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00144899.json	7300	db7edc8c343a935b9866c970f180a34ac08f006c773c7b50dc89f24d5cfb8e30		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00144900.json	7312	978eff375a6aac96230199770a4d8ba387b7b83386c83fc17efd235825bb8cb4		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00144903.json	7231	bb729dcb9dad56bd9acbf9a78d81aae07631390c77939f79ed7e2660007b5b35		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00144904.json	7846	7f98c96a5be5ef47065b1906aef5cc705f4b5c2b2bcafa1a58cd74a5efbfdeaf		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00144905.json	7212	9c7b33564c3e9bbf17f632755c975520abad6897fd36f08920319b2561b08380		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00144910.json	8554	616444fd5b439ea670fbc398f767396dbb36c5cc8f27d00892f62688246b4e69		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00144911.json	6847	c2256d92c159d80b2c33f25c1ad211790c754e3cc76ab18f9bf39944b5061a1d		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00144928.json	8436	2e576a401a2d00894a250bcd05ae5e6e916b87f2bd6fc713d4b794ae1d41034d		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00144935.json	7487	4dde286917016f9dc5de7511d884a416fd8f6488ee01dd03567bb7cf0c168a70		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00146150.json	10062	f860c69feebc16808d5284811c07f1c6e123fda812760de1c88527cf67f883e7		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00146151.json	18176	3ebb7f844f1383c75bb17de21910a60b05d540a05ecd2716d2019df5f44f417b		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00146153.json	9173	69dbdaf04258d1ad7021ab9b5f39059274b45cc5162e37931f2e2fcb64a1daf4		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00148333.json	6523	0c8a2a6637b8d79c272ff1e735d494fd2fb78a4996dd5364994ccde717f48d03		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00148336.json	6506	c1aabca82763bcd3d8bef460f9415e8d375edc271ad3d79905328462dd19bb9b		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00149461.json	10647	e86d5c731d45fc7bdb4be6093b8e0adab0f620a82276cc6d3fb45087256b681a		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00149467.json	7723	3ec3875c16362e7e691d5c2d229cef2e239163539ae51d3f9335e7a952e6de97		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00149476.json	6630	cf2b28098c0324a7a1bb60b257af54809028111192da7926eb4a8fb207b4baaf		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00149489.json	11873	094a973ce51143817a2e0a78b41d8874751c92f5f88a8d10447968c8068a85fc		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00149494.json	6677	1c392834f36b38641787d03f0fa26a7d4ea523aaf06fea93873b1c86bb9f1f24		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00149524.json	6618	5cd8e4bd8cb5c46a555992b145e5e4d74a3c1688e18c8fc781c9c694a8876cf4		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00149592.json	6692	83ab85836c236acc269f5a6d350afd3fb47c5277eb1025a3d90ff1f0fb119ade		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00998640.json	11342	7bd621e9d72d55ff1c4058ec3e121c34996439c500e930be38f172a1fc924fdf		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-00998642.json	15044	fe06304af1186852fb9f5b54e54e2b6333a7343b70f5e61b58b27a5da1eef417		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-01434878.json	32312	84de793fe546986a5cdc885b1d374e410e41664f501be4825fbafb9d6ef9d3b5		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-01434879.json	13909	02d57849542fc3176582180efdc03a60cc04ade06e879ef7d38e9ce80d31069a		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-05956999.json	10949	974ad9b3e1b57c17c605ca8d25b6fd8254f1c857f536d029630e906c217eae9d		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-06565413.json	7825	708597fa8285880630b594da0c0065d190267bd0dbb02317fbc011f03efea19b		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-06760269.json	53427	0ee58c2c9622784212848c7c5bf7a280772f8b4181b2f14867782dc84ab5368a		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-06802443.json	50547	a324d53757300cc970113bf7509f32015b6426b4fc2e842b69b263d247c487e7		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-06835030.json	51670	b1076ed0e66152312ddc0ac4fe169487fbd0471ef106c2590dc8e5b4373567de		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-cia-rdp78-04691a000100080008-6.json	9298	49cc41fed741155c0f70df17e3ae68a70f01cecfd4a510f37661358de867b137		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-cia-rdp81-00261r000300050003-5.json	15825	1e5a9aea1bc690819ec6dd54d08ef70f64974ab8f4bfe57c0e64c065973a796c		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-cia-rdp81-00261r000300050005-3.json	20982	1d7d895a28fee9896592e359b46cbc4c1ff97af1d92de5e7fcbf94a19a4e6310		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-cia-rdp81m00980r000100020024-3.json	10185	928aec2a194b67d4b4a4d1bda8e6a1bb616f7325fdf63e3149e69113d1153a9e		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-cia-rdp81m00980r000300060024-7.json	10765	ddb3ba82826dcd5a5059821848c598907104a8c9ff667a29bd874884fef64490		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-cia-rdp83-01042r000800010003-1.json	8245	4ee52ad96e51445c34aae4a4242a66740a402374d9dac7fbf852141a7e110b8a		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-cia-rdp90-00530r000300560009-4.json	61971	06c8d9b05724928ee4fe19d49248de8e7c440888e4e996f959af43ee8f056d4f		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\cia-readingroom-document-cia-rdp99-00498r000100160078-2.json	10735	53d5d31bffb7f7b6c1060f5d881282c526d5174b6dc8ca11f9cea14506371ad7		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\CiaCongressionalHearingsOnHumanDrugTesting.json	9327	ee4c88f447ec751601071d6a8d699204c765313b1cc455da356e406968ca3ea8		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\doc0000017462.json	4901	7280adbadba7529c15a0b04d74db24155d51179cf5464610421857a3df51c419		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000017355.json	6038	b0a167ba0abb23eb2d937c947daf64804eca69b35619509021c70bfbe878e751		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000017367.json	6154	f33dcb82a9fb5b3b8aff439f93b7d75e929e3892fac25423d199b75a5be98c45		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000017373.json	6026	04238df7d251050283aa8b856ad98122a42e6024b2328506c9532ad2cc39f8a3		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000017400.json	30151	7bed28eae46de241fa1b654f43afb65ef04e1b4c16da8f396106f0fb7e2bf96e		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000017410.json	6021	26cf0494169f3a5dfbc03acebb1451a44f105dcc0add08e57b9ea56612a8fa9d		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000017429.json	6020	faf018ee1a0234c498634bc66b8170f86fc9f9ac7e265f15ee9c98ca048b1c2a		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000017430.json	6026	17018902403691ed5d4f06d1ac29902f3cb7552045ad885d01e455e5d5014e04		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000017450.json	6044	14bc696918cbebd114e279d7d8fd823ee45c9dd402e35d382c382ebd517d9d28		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000017469.json	6171	df3f7b0b1a8b06e39aae744eef5d03d88bce9249bc377619747a2581ea6db4b6		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000017474.json	6012	fa26a3ce7b7f7b646d3db8b9fe90bccc15b900adaf47fe90c28d861333df3d3d		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000017483.json	6155	6b94e864473f575bd18926d16b27327374269381e4b38f42fa7942cad437c1ae		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000017487.json	6014	b357e94a80315ac06974e3fcc434606c17d8fe56bc73125408ca633a07e0c67e		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000017490.json	6157	eeb5841a05f71938c5523b991d3485389de932a97088a74a23cb8f791ed9cb8f		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000017494.json	6160	f981ff77b06a1c0e7c53f1d51e18708d2dc7cec16cb48f5fc91ee8d1275a49e1		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000021121.json	6007	dde19c90a003802b6f0a8e3102f73ad57b0ac0a16517c236f43977711541273f		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000021998.json	6006	724c73199e324fcc01d02dffc4824200ae96e6cd8d10c5b7814f02db49520b94		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000022006.json	6006	ba925b6b38f308db8f9905d76dc550c553ed9c1e2e7763902a0f7bcfb1357915		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000022010.json	6017	b2796fc3daef83543b02e8a6bf6d97a4271a9341c9c88bd1f97e50efc2a4905b		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000022036.json	6154	34cf0e1fde9c96497a07aa287e836be7991548ee67623673d7e0eb9592e5f70d		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000040395.json	5833	7101d0841dce65cb559e88547546bc23acc4a6c871adadf3a3d977e939452de0		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000144687.json	6005	fde76eeee49907532ac1d728ad174ce97b3ba1bb0ababcb40a6beca50bd0e902		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000144692.json	6005	14216e610ae8225a7a394bf6366f63193e43b3b60ca9bdaaf0d585ce568a14d2		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000144820.json	6028	5b1b144022cc0a08fca1e8bf15e04f4ceecdce8f9e6e07ace0c38e1926728170		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000144903.json	6007	086756a9d25cbaf52a478c17f50c8c3934bfe9df1d402310cb413182017cc9f2		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000144904.json	6005	f4232f2a2d0be8794315d79631fad7ffd0cdb85fca7e7e82cfe87a1c3a893087		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000144910.json	5817	103e599b9a58e525607112cb37516dc1b40e37eb25ab5d9f5d8538ebe1e176c1		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000144913.json	6000	c7feb9e0a772564d44b5c61781786afd3ab9e91d76bd312378d6ba5f0c8862a6		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000144926.json	5999	1113126fb4affd288633ec9010ee3b49644b5f57e9c0bf6fd4a1adcf81b7ecb1		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000144956.json	6021	6de60fbfe3f34231a4cdfaec55d98c63a6be1f2568d8738ca1d7d1f8cae3dc4e		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000145894.json	5814	32411cec558ecaf05f39af19994053598b84544c49c3240fd1ac8117095b4f9f		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000145896.json	6012	5bf9ef4d76ea6b93f415e44455132403b34d5d82faff95c8265d967f48a28229		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000146077.json	6156	5a92de509f2de7545c08fc10663c0ad4fe8d9c3cc4a7db983b3aae228e429428		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000146090.json	6001	6de56135ae0951f24399a193719b65887c15287784cd44c38140c4afa49cf490		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000146091.json	6164	b136d2f1b9e3656f5ebd216233fdd0e3f2b528e65a95c04d1ecbbbe85468edb1		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000146092.json	6071	7d7f9eea5d65e8260ad86bd97a43ec0a71c563b38dffafe0c3ea70d5af66310a		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000146105.json	6005	2173d50e2c425ed46b853128e864dad90dc027f56f7e083995321613d13da9c3		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000146110.json	6140	03e736ca8c7b2859f79d30a86436e99879e7172632faba3fdfccfa8bb1a5117f		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000146125.json	6009	5b33ce8468b37316c79889345ff72652c56db246b39f7e0865fc5bb9dd174f3c		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000146136.json	6144	b236d10eb9dff1a80ebfb291273d65e4b11f9971331db8028309975306f8098a		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000146143.json	6028	9fc9463a093c60ebbdb5fde13df99007c1724d314215b3c777230911fa472333		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000146147.json	6143	7c97fa21df9a0c137c18579e004828b713910bbfbf0dd75504a57c121426ddf0		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000146158.json	6009	40bb1ede88ae69fe86c1469af311e0e9bc9b7e7252b6933800a173e592d68175		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000146193.json	5824	3055ea9fcd220ce6212429a5d2ba9aea3b756e33aa9998d8c71c6b2bc36fbfb9		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000146228.json	6159	84524c6093a4e9a3118466e297902e3c3c06e5716cc75f997f0845b4e704c408		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000146232.json	6154	24e5fa4cf917934b68fb229462cb85c1551057de00b79b50183917a93782f0d0		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000146331.json	6146	4ec133821a182d45c5d25a482591266d3e7c90d36d5d33e292348a7c85d048f4		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000146354.json	6159	d3a0d9a943dd4a52b2b32cb7f9b4c8e750eca5529484a15ae6f8177cb3d583e2		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000146358.json	6155	0a6d6c2802f4575c168fe7f3380be9fb41d251d45f4ac73192dc783f8371a435		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000147006.json	6018	2ebd270ba269c32b87816996d5008789fef72b64f9071937a3b3d098f4df15bf		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000147385.json	6022	7e0737ece2c7fba27e628819bef9a7971a94b3311a3dfa11e5dee9fcc419cada		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000147395.json	6162	e49d858fb3d27472369cfa3a320b3f7e5e3098500b04223b3b9eb5ea8f6ac9f3		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000148075.json	5999	090f7a495bf06791642cce0304339508f9b1ac20e76bd02da47bbf9b285fd18d		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000148190.json	6004	77ebd5bfcd310167db3fc7f27ace20a308c04c07839f5e2bce836c382fbb70f0		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000148249.json	6021	f488cce1f454b81bdfdd1d550aca8a52f579d1cc37ede3dd44b85aa4088f06d8		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000148281.json	6163	6b347986769c0c7569af139ec01c2742ec2f72419a3dd2bf8cbfb1d2ca6d82d7		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000148312.json	6002	5a169d5f3add124fb0765d583f4f76abfc2693dc5da58fae8ec5d0132cc23814		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000148377.json	6002	b73b50e3e28e808c177a98215551b748ee899b45298bfd68337490d6f9feae40		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000148468.json	6162	07a4d8ad814e42ec8d2bf32a26473fff11e4c91f4587ffbb33a6b1a8f59461a6		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000149448.json	6038	5e0c926bafa24dfd14501095823ebdc4ce48f89455853ba61f8b929ee03080be		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000149466.json	6161	5f246f45d40741c90f5e2df2ac1363100d1237fa24c90da2f8236f586bb7326f		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000149494.json	6026	3e284041610f610435a23093dad7fc6ef48a52219f80ffac6241522485b0d879		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000149565.json	5811	2286de94625d070ce70f76ddbc636822b7f00bf53bc1d98a959a049af1567682		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000149575.json	6023	2a68a53605e69651b25986c8a25a65d5fbe04edf8fac843bf34b2845a5cfb4af		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000149587.json	5820	5a05c598f506dd2fbb98b2d03237ce49ed96bd932f2798b721b7f6911a8c6a14		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000149608.json	5834	3192c48d89c0151c9a54f0b51afa1ef5560ca043781e41043a5ef43e4c7e6604		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000149614.json	6162	079501351c726fb8965f13fc144e094bedc364fff6e87dd6ab4bc05dcfaafd0d		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000151521.json	6145	26900bd4510ac038f1e99d91b54f8177b281dd924035a5d2d860aa307fc7fec9		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000151550.json	5998	b35f0554c3aadd9808cb0fceeee959913609f931cd006b711d043d18879f9883		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000151552.json	6142	58a5da0ce30f5efc7bbd390774939a29b2d1cc3fab924c849ed53060fd8a31ef		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000151772.json	5826	733a12e9f882df5ef1c81eb89f9cce9cfd83cbcdcc5fa1e9760d591a11b99657		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000151786.json	6140	b8e1825e52f0a5edd6b00fe7b9efde53fcaeb638e16b95a75714d948f805175b		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000151793.json	6151	5f35891851a841e8a243408de5d53ea59c7921a877af6644c3b1e8869e1e2ab7		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000151796.json	6012	da3afa69350210292a1c90b4b2609298a51f2315e1e836735d3b14f2176ed3b5		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000151809.json	6139	636f8baa5330fad48b2865a2c6461a62dd4f793300cd52ef4a110e65280e35a3		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000151824.json	5825	b5a9561186ccc543b51f542730e357560e4b8c29a02f8701a49c91f78005c0c4		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000151834.json	6017	9573d0517139a73019c1e3f605d3e32c6685fafd14f0df50094ad9438f676963		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000151873.json	3947	0e88913cc002d97135153469479f8595d82d09c9fac480d83753c974931199e6		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000151887.json	6003	d63d188721e63ef0bb2b0ad8a1b8a1d344a2a5c7b385751fbe00d2d86d7a6d61		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000151896.json	5836	d0e5359802de207de7573ac39cf0e900b671ff30300894c5491fd20e864971cf		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000151899.json	6140	a4fee4c126ecdaf314a20aebf6d5f8e384f30c90190b2f3dc26e585a9cf736de		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000173520.json	6139	9c79d725ff2e7410320fd194cebee6f30d4cc43882a831d2665aacb189510543		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000173523.json	5928	0f567c050f1d47c493547a108569f1bf867121ce51547adf341956c380c8864a		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000173603.json	6008	1b6d29a1310f48672a22825f895e421a995b405771116a48e06d0705bd5374cc		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000173876.json	5824	18ec925c4d6e7b674159107178209827f7121fc08874b4e9577178be85532725		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000173978.json	5820	126a2e019d80999a54899fedbd39b4272d9cd8590d9a223ed92c3e7a38249e82		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000184362.json	5841	20a84cbb7c26dbbc7b74a05137d24be9664e36ca66be88bf9dffecc20fc34d45		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000184387.json	6138	b494c3a86edf616d26c8e01b0baafa3634d01efa09ec15816f885cdbe08bca6f		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000184399.json	6005	7b789f784de2bd36d5206bbd3908cb4f6c4d2e04544bb24e692df0a4ea16b182		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000184432.json	6161	addbf2440f0f8150058a917d0267cc9a76a24dc381c93223c7b5f97552c685a0		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000184460.json	6153	18e2855969a2a4cbac03be885d79efd0a8c90d2a3e2a90f1d71cbe19c8c5fc12		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000184486.json	6156	21bf7680b6aa54b3cef429a57d892a50b23e2fe621538a3b2c73c6bb0b7861ef		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000184487.json	5838	bbe05d26c75802086f767fa8b2f22bcb04170a67d7e31f3b37394fa0f3e0d64c		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000184543.json	6002	1c88b3873224bc7023db65891527f25bb50834c795ad27520bfa498bafd9c5f5		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000184546.json	6156	9d221eb87be8f52be3d026f72062b41c33375417adc1f99907a15f49fca93eb6		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000184582.json	6092	47295962227060a79f25328a68819bc67ccbd6c420d4afd796fe3e208ba2a12f		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000190516.json	6022	ddb298a32675d3daff0ee63c7fceb83d3582fa2d9ba4c6b5accfd18afba89c3a		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000190518.json	6005	70594e42f87b4ba59a01655e95655232d893ba1f5f4410fd17f84bcb4f10e2bb		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000190874.json	6009	66832a3b9d932be4f927a0eeee98b3183afae6af2925913d8b512600789f6976		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000190884.json	5825	f5202e983b202fe8aae54797902ed7e5323de32f9e972e595cf79435e326011f		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\DOC_0000190886.json	6141	36524af3b3216fa2b1057c426138e74daa781e333e1e53424fd55f39290c9ee5		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\human-drug-testing-1977-hearings-sections-highlighted.json	7985	16ff2b359a20146c3f24b9e7eeef59d3ac6e7e43f614d0368cb9c7169523eec4		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\human-drug-testing-by-the-cia-1977.json	7479	1329b2696ac349df84dc61a73d3ac6313a04a1fb1622fa8f7adbbfb536b38f71		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-meta\US-Government-Medical-Experimentation-On-Humans.json	12574	3df38f24e97c33d5a535be05cc236600f4d354c121ae4c2c7677b107b6decb12		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-items\avail.tsv	11581	ee74a58784e332c35c48bb2e14261a3457b7a1ff24a47f71174b4aa692c533c3		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-items\hits.tsv	37050	b317256a69e65795fd6a6c503242e61b6e17bdf4a85d6b2d8b971c2ed1ece854		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-items\meta.log	4237	efe1df8a47ce20de7a5f5a6ac97e19e378b37e715c40bd8ea154b74d91878dc0		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\juice-items\txt.log	4019	05367c6c833c71b461d973db8d702981c46da89a1e384e22753b7d36734dfd73		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\all_contexts.py	636	1bead3caff457ccf89438f78acb85508ac15a2ebcbf2d080870dfa6d0d8e00e9		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\analyze_ocr.py	758	f10bb3ca2c930e4af53321777c4d0712216d428f664617ab5b16299edafb25d5		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\ancestors.py	733	97eee3eaaf9c4a240f7f739986cc26d8298e75a1a7a94ea083d0be76e2f0df8a		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\cat_only.py	462	8b50b6cb798e4008a36873ff0853e003d0247f95ccc5290897f8672d5a6c81a2		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\check_cia_attachments.py	565	563096aafff96aea94de7317e6ef8bf189bdc44a083394d7518d822b2014063c		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\check_djvu.py	812	5dbd4df56c16d3e3bdd349eadcbb7d923b9fd802cef9c73f9800fa729ec43a5b		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\check_dod_mirrors.py	689	0b88a53e3a80394062b1bd265c963e9c8bcc870432b8c16b8275b068c9f8f1c4		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\check_img.py	171	4b319b047c2222ca01305ffa3fbfb7aefe33d4529ef18375bcb8a6e48297d8ea		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\check_mirrors.py	1106	613148f68980da7f6ff364d59aa38d5928a67eebe625e1266c54b18e2e36f790		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\check_nara_originals.py	651	cba81d2e4cb91faea18336222c0ba5c6a3b04b2334747fb917810b32224b6e43		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\check_originals.py	1164	d812d4af5c5742140a50b151c6353f6f122c1fe233f8282117f950a6b0e22e96		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\count_nara.py	790	6b145171312144edc2164e75ddaa896bcd25e3b95c517986ac1eb3e3ddf7f05c		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\count_quotes.py	499	b50d95f686003cab258259e3cb268be302833db33df7136f92c0028c6f8f6dd2		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\create_maxwell_folder.py	2629	8df4f37dd5bec164177a4e74f83243476d7f66a3b47c5006deefb41b2fb9147f		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\download_samples.py	628	f74478bdc595dd266424858a5ad059bb68e2882dae55bf18e5ca10f9ce19cf9b		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\download_source_originals.py	20384	379ae91ead8cc65e53b5080fee490c2c89ec85d5dcf782e58bec602fe3964ee0		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\fetch_djvu.py	628	c7f4679f658b3849179a4bf3fb4e7cd6a9a54dd7882c2edb303703dd19184e99		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\fetch_ocr.py	2512	9e590071aef417d188bc1d031ec850de47cf73455af6197af1fdbe367a66f04a		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\find_maxwell.py	279	a370d4fff6cb36b913bdfbc36c5aa4361083d75b37c40824c4edd23e14ead30b		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\find_register.py	642	b27e3dc371198f1026906aaeafbcfdbb2e83af0645fba50125eef97f8b067368		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\get_obj.py	492	0b92fc0f825a8ea601befdff6cca336fac510a9c7cc72e89a1e54be688140501		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\hit_frames.py	587	12f4bea99c219966615ddb2f8e0aecffc27f2a92c4c88c7608feb0226a83be50		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\hit_summary.py	196	e06c32253ecc3b383a5ba94d416dfd8684703c3bafbcdc24caa981e053865261		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\ia_files.py	994	636b361d05961252bd80ab022aeff15f5b1f461f6e129fa44e6634d8c6212b8c		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\ia_meta_fields.py	690	f1cba34656839084b7ce63e7a3c26e55724e8dc39b438728c3d7ec12472174b5		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\ia_metadata.py	947	fb3076015dbcf56c3bc27ee4b7082b664a28b006b97dc626189901740e2c6a88		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\ia_search_ident.py	572	a86d222be9e6ecce05274505227d45722efe8d0e979e15a2c6f1a614d6e300d5		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\ia_search_titles.py	742	599538431ac37a237165c8ac3839fd47b60463c541d6855edae5b561502fe9c7		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\inspect_hits.py	570	c4509bc6b8278d494531feefdad94f80fac389a825973c7792e1c0cc2b8fa247		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\inspect_nara.py	687	122cd1963b99a7a3bbc543fb3b7f1c17284ef0d01c7157720c078f996d6a5884		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\inspect_objects.py	568	c8b7417d608f758d7034ba5818cb3ea38f399abd374a504a754080b2b836dc04		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\inspect_research.py	291	e0e34e7f1a702191cf06966d19281244ea1ae74fb0456f6ad76cdaa514233d56		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\list_maxwell_ocr.py	510	6647c31bffc00d6d168b03e4bd11074808edb276a371e85f9d59ca711227f29f		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\list_nara.py	890	9673aaf1801dbb11859884523081fcda4655406480b03d677ec80ceaf2d8bc99		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\list_quotes.py	701	6c5959384bb834839d07eae46ba6302bc623082fe884170aff937c68f9a71234		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\make_ba_dump.py	512	6ea945b40872bd38a25b68dfd8151b41d5b9d319546ebd6cfedab1a6b4eaf0ad		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\make_hit_index.py	2603	7b9bb78b2739ad71b3723a58ac62630f7c3d7078593daf556daa1352e5b00e26		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\make_mkdelta_dump.py	444	b7520f13fe8e12b72b3f8300d76c7776f088137787a8177fa014ff74e26b1bf2		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\make_mknaomi_dump.py	486	d2d88e34e469fa8e1d98868dfd2f6906c243b83c0d2d4aaf4ca64bf53a914d6d		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\metadata_report.py	1365	94be87385c491b0793a7211c11ed5b4b4006c9dad233b13f3d57abf08ae533ce		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\nara_exact_dump.py	1801	c00dcdeb8f6eb15405a8aa191aaf15bf6165995b7345dfb54b535ccca0ac601d		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\nara_harvester.py	46461	9609f5e838b165db9274e72ef36c54e444175a0251f74a4c399bd5587326fc6a		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\object_meta.py	525	720271809fc5bdcda6d0bb01bce970d446980ff70768503310566ac774a59b42		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\ocr_counts.py	720	fc0fdcd8bed31611148ff27cb962859bfdf1a586eedf2e15a0ac6feb00f620e0		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\ocr_counts_tiff.py	812	750730d57f042173096bdf78dcc2522b6059d3e54beda436d4166bd1a5800d59		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\ocr_samples.py	439	ed880c40192ea05aa74f6f5cdc3b66f511856bba64f8e113634d7299ba449378		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\pdf_pages.py	279	370cd6aaa9a5a9ce840ab0f2af23645e0872856484e05ac71a82386c9546023e		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\prep.py	501	f896f3961dd1196da3026c891c9207cdf040f6d4443a404c6317bdde090ce638		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\sample_urls.py	537	46c2f9174bbf249ff8be16b611e68daa99ea85ed5492c654a3b053c95ada5af1		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\selected_contexts.py	1107	0452ac77873c442f64bbb5431b933155c18bdd4745dcc07fe505cc65fcb717b3		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\summarize_maxwell.py	296	bc4e7abb85c09589c669012d425974242302ae227dfa3c7b7a8be4a9e2271220		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\test_search.py	814	8239755cce98b7c456ce05b7f53f9c3fd1ee85e88f85c93165ee989d40e1d911		local-research-artefact
+_meta\consolidation-2026-12-30\finding-aids\scripts\validate_report.py	1622	a2773895bb4c524a8051527065ab38b3a0535dc38ac2438bebc493bf0d5e16fb		local-research-artefact
