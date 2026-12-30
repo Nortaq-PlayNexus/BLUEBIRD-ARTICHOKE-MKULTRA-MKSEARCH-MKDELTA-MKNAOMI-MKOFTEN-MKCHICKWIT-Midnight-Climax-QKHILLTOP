@@ -16,3 +16,5 @@
 "L015","cross-programme","Resolve GitHub-discovered CIA IDs using a network-capable client; do not infer trust from mediated errors; see trust_sample.csv","S16 S17 S18 S19 S20 S21 S22","blocked"
 "L016","03-mkultra","Parent tectronics/Project-MKUltra API retry returned 404 on 2026-12-06; visibility/deletion not established. Fork remains skipped.","","blocked"
 "L017","cross-programme","Await local metadata TSV feed produced at pinned TodayInCIA SHA eb1ce44031a35d2a640b067abe7784c211903d93: ids/muckrock-ids.tsv, ids/bluebird-candidates.tsv and ids/artichoke-candidates.tsv. Validate pin, source file/date, dedupe uppercase ID and union windows; no clone or CIA requests.","S17","blocked"
+L018,cross-programme,Acquire and classify additional originals identified only in juice/meta finding aids (e.g. DOC_0000020476 Brief Summaries of MKULTRA Subprojects; DOC_0000017xxx series; CIA-RDP90-00530R000300560009-4); verify titles before any deposit.,S27,open
+L019,cross-programme,Page-verify deposited transcripts against originals page-by-page and promote only supported findings to claims.csv; current deposits are hash-verified only.,S23 S24 S25 S26,open
