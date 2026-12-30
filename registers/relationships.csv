@@ -1,1 +1,8 @@
 relationship_id,entity_a,entity_b,relationship,date,document_id,page,verification_status
+REL001,BLUEBIRD,ARTICHOKE,New designation proposed for Project BLUEBIRD (5 Aug 1951 memorandum),1951-08-05,D050,PDF p.1,hash-verified
+REL002,MKULTRA,MKDELTA,Special MKDELTA procedure established to govern use of MKULTRA materials abroad (per Church Committee quotation in compilation),,D078,PDF p.7,hash-verified
+REL003,MKULTRA,MKSEARCH,DCI furnished MKSEARCH information to Senate subcommittee following MKULTRA testimony,1977-09-21,D188,PDF p.1,hash-verified
+REL004,MKULTRA,MKOFTEN,Project OFTEN described as last in series of CIA drug-testing/mind-control experiments (1979 press clipping in CIA release),1979-01-05,D189,PDF p.1 (djvu text),hash-verified
+REL005,Department of Defense,Central Intelligence Agency,"Joint Edgewood testing: CIA transferred $37,000 to Edgewood in 1971 for EA3167",1971,D017,PDF p.5,hash-verified
+REL006,MKULTRA,Subproject 9,Subproject 9 funded under MKULTRA authority (DCI/DD-A memoranda Apr 1953 cited),1953-06-09,D079,PDF p.1 (djvu text),hash-verified
+REL007,Inspection and Security Staff,BLUEBIRD,Project BLUEBIRD listed under Security Control Staff / I&SS organisation (T/O memo),1950-10-02,D072,PDF p.1 (djvu text),hash-verified

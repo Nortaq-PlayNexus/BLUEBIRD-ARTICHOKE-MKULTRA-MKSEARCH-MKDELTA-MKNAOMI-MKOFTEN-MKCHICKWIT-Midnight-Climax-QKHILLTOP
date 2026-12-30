@@ -1,20 +1,23 @@
-"lead_id","programme","question","source_ids","status"
-"L001","01-bluebird","Locate and verify original records and related archival references.","S01 S02 S03 S06","open"
-"L002","02-artichoke","Locate and verify original records and related archival references.","S01 S02 S03 S06","open"
-"L003","03-mkultra","Locate and verify original records and related archival references.","S03 S04 S05 S08","open"
-"L004","04-mksearch","Locate and verify original records and related archival references.","S04 S06 S07","open"
-"L005","05-mkdelta","Locate and verify original records and related archival references.","S03 S05 S08","open"
-"L006","06-mknaomi","Locate and verify original records and related archival references.","S03 S04","open"
-"L007","07-mkoften","Locate and verify original records and related archival references.","S04 S07","open"
-"L008","08-mkchickwit","Locate and verify original records and related archival references.","S04 S07","open"
-"L009","09-midnight-climax","Locate and verify original records and related archival references.","S03 S04","open"
-"L010","10-qkhilltop","Locate and verify original records and related archival references.","S08","open"
-"L011","01-bluebird","Retired blind-prefix investigation; CIA-RDP80-01794R000100230024-0 relevance unverified. Do not revisit without corroborating citation.","S09","closed"
-"L012","01-bluebird","Acquire GovInfo CHRG-95shrg96408O original bytes and verify cover and rights; extract cited archival identifiers after review.","S04 S12","blocked"
-"L013","01-bluebird","Locate official package or complete library scan of 20–21 September 1977 hearing; verify bytes and catalogue metadata.","S13 S14 S15","open"
-"L014","01-bluebird","Investigate user-supplied NARA RG 263 Executive Registry / OPCHRON finding aid; capture verified NAIDs and access restrictions.","S10","open"
-"L015","cross-programme","Resolve GitHub-discovered CIA IDs using a network-capable client; do not infer trust from mediated errors; see trust_sample.csv","S16 S17 S18 S19 S20 S21 S22","blocked"
-"L016","03-mkultra","Parent tectronics/Project-MKUltra API retry returned 404 on 2026-12-06; visibility/deletion not established. Fork remains skipped.","","blocked"
-"L017","cross-programme","Await local metadata TSV feed produced at pinned TodayInCIA SHA eb1ce44031a35d2a640b067abe7784c211903d93: ids/muckrock-ids.tsv, ids/bluebird-candidates.tsv and ids/artichoke-candidates.tsv. Validate pin, source file/date, dedupe uppercase ID and union windows; no clone or CIA requests.","S17","blocked"
-L018,cross-programme,Acquire and classify additional originals identified only in juice/meta finding aids (e.g. DOC_0000020476 Brief Summaries of MKULTRA Subprojects; DOC_0000017xxx series; CIA-RDP90-00530R000300560009-4); verify titles before any deposit.,S27,open
-L019,cross-programme,Page-verify deposited transcripts against originals page-by-page and promote only supported findings to claims.csv; current deposits are hash-verified only.,S23 S24 S25 S26,open
+lead_id,programme,question,source_ids,status
+L001,01-bluebird,Locate and verify original records and related archival references.,S01 S02 S03 S06,open
+L002,02-artichoke,Locate and verify original records and related archival references.,S01 S02 S03 S06,open
+L003,03-mkultra,Locate and verify original records and related archival references.,S03 S04 S05 S08,open
+L004,04-mksearch,Locate and verify original records and related archival references.,S04 S06 S07,open
+L005,05-mkdelta,Locate and verify original records and related archival references.,S03 S05 S08,open
+L006,06-mknaomi,Locate and verify original records and related archival references.,S03 S04,open
+L007,07-mkoften,Locate and verify original records and related archival references.,S04 S07,open
+L008,08-mkchickwit,Locate and verify original records and related archival references.,S04 S07,open
+L009,09-midnight-climax,Locate and verify original records and related archival references.,S03 S04,open
+L010,10-qkhilltop,Locate and verify original records and related archival references.,S08,open
+L011,01-bluebird,Retired blind-prefix investigation; CIA-RDP80-01794R000100230024-0 relevance unverified. Do not revisit without corroborating citation.,S09,closed
+L012,01-bluebird,Acquire GovInfo CHRG-95shrg96408O original bytes and verify cover and rights; extract cited archival identifiers after review.,S04 S12,blocked
+L013,01-bluebird,Locate official package or complete library scan of 20–21 September 1977 hearing; verify bytes and catalogue metadata.,S13 S14 S15,open
+L014,01-bluebird,Investigate user-supplied NARA RG 263 Executive Registry / OPCHRON finding aid; capture verified NAIDs and access restrictions.,S10,open
+L015,cross-programme,Resolve GitHub-discovered CIA IDs using a network-capable client; do not infer trust from mediated errors; see trust_sample.csv,S16 S17 S18 S19 S20 S21 S22,blocked
+L016,03-mkultra,Parent tectronics/Project-MKUltra API retry returned 404 on 2026-12-06; visibility/deletion not established. Fork remains skipped.,,blocked
+L017,cross-programme,"Await local metadata TSV feed produced at pinned TodayInCIA SHA eb1ce44031a35d2a640b067abe7784c211903d93: ids/muckrock-ids.tsv, ids/bluebird-candidates.tsv and ids/artichoke-candidates.tsv. Validate pin, source file/date, dedupe uppercase ID and union windows; no clone or CIA requests.",S17,blocked
+L018,cross-programme,Acquire and classify additional originals identified only in juice/meta finding aids (e.g. DOC_0000020476 Brief Summaries of MKULTRA Subprojects; DOC_0000017xxx series; CIA-RDP90-00530R000300560009-4); verify titles before any deposit.,S27,resolved
+L019,cross-programme,Page-verify deposited transcripts against originals page-by-page and promote only supported findings to claims.csv; current deposits are hash-verified only.,S23 S24 S25 S26,resolved
+L020,cross-programme,"Transcribe/proofread image-only originals against page images (D005, D014 stubs; QKHILLTOP RDP58 scan; Sims and Kennedy-letter image PDFs) and replace stub transcripts.",S28,open
+L021,07-mkoften,"Locate dedicated MKOFTEN primary records beyond the 1979 press clipping and DCI statement mentions (funding, Gordan expert file, termination).",S28,open
+L022,09-midnight-climax,"Locate dedicated Operation Midnight Climax primary records (safehouse authorisations, George Hunter White files); currently discussed only (06760269 p.3, D019/D021).",S28,open
