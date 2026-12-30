@@ -33,4 +33,5 @@ originals in `registers/documents.csv`.
 - Programme assignment follows document titles first, then the local manifest folder; deviations are recorded in the classification register. Single canonical copy per SHA-256; other programmes are cross-referenced, not duplicated.
 - `feed-01` branch content (TodayInCIA metadata TSVs) was left untouched.
 - TIFF originals are stored as regular Git blobs (each <20 MB, under GitHub's 100 MB file limit) because the account's Git LFS budget is exhausted; see final consolidation report. No LFS pointers are used in this branch.
+- `sha256-manifest.tsv` / `upload-manifest.tsv` hash the committed (LF-normalised) blob bytes; `master-inventory.tsv` hashes describe the local source files as found on disk (CRLF working copies where applicable). Binary originals are identical under both.
 - Large excluded corpora (UAP/Dulce/Tesla/Stargate trees, ~470 GB) were registered at folder level only; per-file hashing was not performed for rejected corpora.
